@@ -1,5 +1,4 @@
-# A custom Sidebery theme for FF Ultima
-
+# A custom Sidebery theme for FF Ultima (optional)
 
 ###### ℹ️ Sidebery is not a major/necessary component of the theme, this configuration is for Users who rather use *it* than Vertical Tabs.
 
