@@ -13,7 +13,7 @@ FF Ultima applies all of it's customization by filtering through user preference
 
 | Preference                           | Function            | Preview             |
 |--------------------------------------|---------------------|---------------------|
-| Switching Tab Size                   |  [40px] -> `ultima.tabs.size.xs` <br> [165px] -> `ultima.tabs.size.s` <br> [250px] -> `ultima.tabs.size.l` <br> :warning: Set one to true, the others false. | ![tabsizechange](https://github.com/user-attachments/assets/44b720b0-8275-447b-9c67-54f73797ef51) |
+| Switching Tab Size                   |  [40px] `ultima.tabs.size.xs` <br> [165px] `ultima.tabs.size.s` <br> [250px] `ultima.tabs.size.l` <br><br> :warning: Set one to true, the others false. | ![tabsizechange](https://github.com/user-attachments/assets/44b720b0-8275-447b-9c67-54f73797ef51) |
 | ultima.tabs.autohide                 | Enable/Disable Autohide for tabs <br><br> ℹ️ When autohide is off, vertical tabs will default to whichever `ultima.tab.size` setting you are using | ![autohideon](https://github.com/user-attachments/assets/30851f4f-0793-4587-bbff-28760308b60a) |
 | ultima.tabs.vertical.hide            | Hide vertical tabs <br><br> ℹ️ To keep vertical tabs completely hidden | ![firefox_dnANLwlC7F](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/fd1153a0-95ef-4490-a929-92e0de632804) |
 | ultima.tabs.vertical.onlyprivate     | Hide vertical tabs <br><br> ℹ️ To keep vertical tabs completely hidden ~ except for *in* Private Windows | ![vtip](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/9f4f4f65-74e3-4a2b-b552-f501429ccb21) |
