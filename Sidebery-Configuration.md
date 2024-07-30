@@ -1,9 +1,5 @@
 ## A custom Sidebery theme for FF Ultima (optional)
 
->
-
-###### ℹ️ Sidebery is not a major/necessary component of the theme, this configuration is for Users who rather use *it* than Vertical Tabs.
-
 To use Sidebery as your default Tabs Management:
 
 1. Import one of the Sidebery styles below, through Sidebery's settings page.
