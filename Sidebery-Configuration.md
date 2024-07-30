@@ -1,4 +1,4 @@
-# A custom Sidebery theme for FF Ultima (optional)
+## A custom Sidebery theme for FF Ultima (optional)
 
 >
 
