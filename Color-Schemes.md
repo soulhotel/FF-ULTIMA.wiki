@@ -1,6 +1,6 @@
 ## Browse all Color Schemes:
 
-###### Color Schemes are enabled through the about:config page. Type `user.theme` to see/use them in real-time.
+> Color Schemes are enabled through the about:config page. Type `user.theme` to see/use them in real-time.
 
 - Full Moon (default dark mode)
 - Dusky (default light mode)
