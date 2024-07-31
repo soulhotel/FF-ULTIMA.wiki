@@ -1,4 +1,4 @@
-## Browse all Color Schemes:
+## A list of all Color Schemes found in FF Ultima
 
 > Color Schemes are enabled through the about:config page. Type `user.theme` to see/use them in real-time.
 
