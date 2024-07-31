@@ -12,5 +12,5 @@ To use Sidebery as your default Tabs Management:
 |------------------------------------------|------------------------------|
 | `sidebery-default.json` <br><br> For the default dark and light mode color-schemes. <br><br> ℹ️ It is also located inside of your `theme` folder | ![explorer_Iyz3pZjiWT](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/0b73c1d5-7c41-464c-b6a2-839d8485dfdc) |
 | `sidebery-alt-dark.css` <br><br> Alternate Dark Style by [frandmb](https://github.com/frandmb)  | ... |
-| `sidebery-cat-mocha.css` <br><br> Catppuccin Mocha Style by [Draff](https://github.com/ItsLogic) | ... |
+| `sidebery-cat-mocha.css` <br><br> Catppuccin Mocha Style by [Draff](https://github.com/ItsLogic) | ![preview-sidebery](https://github.com/user-attachments/assets/dec2d002-2257-47dc-84d1-7a35b013088d) |
 
