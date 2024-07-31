@@ -6,7 +6,7 @@ Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
 # FAQ
 
-# My settings keep resetting!?
+## My settings keep resetting!?
 
 - After following the [installation instructions](https://github.com/soulhotel/FF-ULTIMA#installation), you should **not** have a user.js file inside of your Profile Folder.
 - The user.js file is a one-time thing, you only need it when installing the theme for the first time - Or if the theme were to add new options through the about:config page. (But that doesnt really happen often)
