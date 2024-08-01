@@ -40,16 +40,16 @@ Reference tables of all custom variables used throughout the theme, with brief d
 | Variable                         | Line | Customizable? | Function            |
 |----------------------------------|------|---------------|---------------------|
 | --uc-ultima-window               | 18-- | ✅ | The main window (browser) background color |
-| --uc-dark-color                  |      | ⚠️ | Used as a global black                    |
-| --uc-light-color                 |      | ⚠️ | Used as a global white                    |
-| --uc-text                        |      | ✅ | Text color for menus, panels, tabs, all in one, adaptive to dark/light mode |
-| --uc-accent-i                    |      | ✅ | An accent color (blues, yellows, greens, etc. |
-| --uc-accent-ii                   |      | ✅ | An accent color (blues, yellows, greens, etc. |
-| --uc-accent-iii                  |      | ✅ | An accent color (blues, yellows, greens, etc. |
-| --uc-accent-iv                   |      | ✅ | A darker rgb accent color                 |
-| --uc-background-main             |      | ⚠️ | the main background color for panels and such |
+| --uc-dark-color                  |      | ⚠️ | used as a global black                    |
+| --uc-light-color                 |      | ⚠️ | used as a global white                    |
+| --uc-text                        |      | ✅ | text color for menus, panels, tabs, adaptive to dark/light mode |
+| --uc-accent-i                    |      | ✅ | an accent color (blues, yellows, greens, etc, different between color schemes) |
+| --uc-accent-ii                   |      | ✅ | an accent color (blues, yellows, greens, etc.) |
+| --uc-accent-iii                  |      | ✅ | an accent color (blues, yellows, greens, etc.) |
+| --uc-accent-iv                   |      | ✅ | a darker rgb accent color                 |
+| --uc-background-main             |      | ⚠️ | the background color for main ui elements (tabs,sidebar) |
 | --uc-background-panel            |      | ✅ | background color used for panels/menus    |
-| --uc-background-solid            |      | ✅ | similar color to the backgrounds above, used for assets that should be a solid opacity |
+| --uc-background-solid            |      | ✅ | similar color to the backgrounds above, used for assets that need a solid opacity |
 | --uc-background-secondary        |      | ✅ | similar color to above, used to layer backgrounds on top of each other (when needed) |
 | --uc-transparent                 |      | ❌ | transparent color, vital for assets that that don't need visibility |
 | --uc-selected                    |      | ✅ | the background color for hovered buttons  |
@@ -57,9 +57,9 @@ Reference tables of all custom variables used throughout the theme, with brief d
 | --uc-panel-border                |      | ✅ | Context menus, popup panels border color  |
 | --uc-panel-border-ii             |      | ✅ | Context menus, popup panels border color  |
 | --uc-context-menu                |      | ⚠️ | Context menu background color             |
-| --uc-tabs-background             |      | ✅ | Tabs background color                     |
-| --uc-sb-background               |      | ✅ | Sidebar body background                   |
-| --uc-sb-background-header        |      | ✅ | Sidebar header background                 |
+| --uc-tabs-background             |      | ✅ | Tabs background color (often utilizes uc-background-main)   |
+| --uc-sb-background               |      | ✅ | Sidebar body background (often utilizes uc-background-main) |
+| --uc-sb-background-header        |      | ✅ | Sidebar header background (utilizes uc-background-main)     |
 | --uc-sb-background-container     |      | ⚠️ | Used for the sidebar container, allows dynamic changes to the backgrounds above, and color mixing |
 | --uc-tabs-lwt                    |      | ✅ | The color of the tabs panel background when a theme is in use, usually a lightly transparent color hue |
 | --uc-sb-lwt                      |      | ✅ | The color of the sidebar background when a theme is in use, "^" |
