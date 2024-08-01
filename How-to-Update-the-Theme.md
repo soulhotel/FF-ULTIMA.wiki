@@ -23,7 +23,7 @@ The method is the same as installing the theme for the first time:
 3. Delete the user.js file once firefox is restarted.
 4. Now you have the new preferences.
 
-> :warning: But doing this will also reset your other theme settings. Luckily there is another way. You can add the new settings to the about:config page manually, which will leave you other theme settings untouched.
+> :warning: But doing this will also reset your other theme settings. Luckily there is another way. You can add the new settings to the about:config page manually, which will leave your other theme settings untouched.
 
 To add new settings manually:
 1. Type `about:config` in your URL bar
