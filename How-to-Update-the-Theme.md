@@ -18,7 +18,7 @@
 > ℹ️ In such a case, you'll need to update your own about:config page, to get these new settings. That's where the user.js comes in. You can use the updated user.js file that is inside of the chrome folder to retrieve new settings.
 
 The method is the same as installing the theme for the first time:
-1. Move it to your Profile Folder
+1. Move the user.js to your Profile Folder
 2. Restart Firefox
 3. Delete the user.js file once firefox is restarted.
 4. Now you have the new preferences.
