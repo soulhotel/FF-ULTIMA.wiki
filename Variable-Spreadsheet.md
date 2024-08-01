@@ -3,6 +3,11 @@ Reference tables of all custom variables used throughout the theme, with brief d
 - [Color Variables](https://github.com/soulhotel/FF-ULTIMA/wiki/Variable-Spreadsheet#chromethemeall-global-theme-xxxcss)
 - [Positioning Variables](https://github.com/soulhotel/FF-ULTIMA/wiki/Variable-Spreadsheet#chromethemeall-global-positioningcss)
 
+```
+✅ Can be modified
+⚠️ Can be modified with limitations and comprehension
+❌ Do not modify unless you know what you are doing
+```
 
 # chrome/theme/`all-global-theme-xxx.css`
 
@@ -55,9 +60,9 @@ Reference tables of all custom variables used throughout the theme, with brief d
 | --uc-margin-inline               |  60  | ⚠️ | Margins/Spacing used to keep certain elements in sync, this number should match the margin of `--uc-all-margins` above |
 | --uc-margin-top                  |  61  | ⚠️ | Margins/Spacing used to keep certain elements in sync, this number should match the "top margin" for `--uc-all-margins` above |
 | --uc-margin-bottom               |  62  | ✅ | Margins/Spacing used to keep certain elements in sync, this number should match the "bottom margin" for `--uc-all-margins` above |
-| --uc-tab-margins                 |  63  | ✅ | Margins/Spacing used for the tabs panel, it usually shares the exact same values as `--uc-all-margins`above but for the sake of customization, users can give it its own custom margins/spacing |
-| --uc-sb-margin-leftside          |  64  | ✅ | Sidebery has its own margins/spacing as well, however it needs to be specified for which side of the screen it is on |
-| --uc-sb-margin-rightside         |  65  | ✅ | Sidebar margins/spacing when on the right side of the screen |
+| --uc-tab-margins                 |  63  | ⚠️ | Margins/Spacing used for the tabs panel, it usually shares the exact same values as `--uc-all-margins`above but for the sake of customization, users can give it its own custom margins/spacing |
+| --uc-sb-margin-leftside          |  64  | ⚠️ | Sidebery has its own margins/spacing as well, however it needs to be specified for which side of the screen it is on |
+| --uc-sb-margin-rightside         |  65  | ⚠️ | Sidebar margins/spacing when on the right side of the screen |
 | --uc-tab-padding                 |  66  | ✅ | Self explanatory, padding for an individual tab |
 | --tab-min-height                 |  69  | ✅ | Individial tab height            |
 | --tab-min-width                  |      | ❌ | a tabs min width (caution)       |
