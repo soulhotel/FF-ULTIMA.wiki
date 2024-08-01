@@ -9,3 +9,5 @@
 - [Gruvbox](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/gruvbox/readme.md)
 - [Gruvbox Light](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/gruvbox-light/readme.md)
 - [Midnight](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/midnight/readme.md)
+
+<img src="https://github.com/user-attachments/assets/3353a604-426c-45c4-adc9-640f644cedf0" width="700" />
