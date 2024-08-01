@@ -1,7 +1,7 @@
 Reference tables of all custom variables used throughout the theme, with brief description of what the variable effects.
 
-- [Positioning Variables](https://github.com/soulhotel/FF-ULTIMA/wiki/_new?wiki%5Bname%5D=_Sidebar#chromethemeall-global-positioningcss)
-- [Color Variables](https://github.com/soulhotel/FF-ULTIMA/wiki/_new?wiki%5Bname%5D=_Sidebar#chromethemeall-global-theme-xxxcss)
+- [Positioning Variables](https://github.com/soulhotel/FF-ULTIMA/wiki/Variable-Spreadsheet#chromethemeall-global-positioningcss)
+- [Color Variables](https://github.com/soulhotel/FF-ULTIMA/wiki/Variable-Spreadsheet#chromethemeall-global-theme-xxxcss)
 
 # chrome/theme/`all-global-positioning.css`
 
