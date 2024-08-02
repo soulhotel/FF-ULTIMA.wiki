@@ -1,8 +1,3 @@
-# How to Update FF Ultima
-
-- How to Update to a Newer Version.
-- How to Update your user preferences (about:config page)
-
 ## How to update to a newer version.
 
 > todo
