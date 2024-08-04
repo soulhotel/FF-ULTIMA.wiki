@@ -18,8 +18,14 @@ To use Sidebery as your default Tabs Management:
 | [sidebery-alt-dark.css](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-alt-dark.css) <br><br> Alternate Dark Style by [frandmb](https://github.com/frandmb)  | ... |
 | [sidebery-cat-mocha.css](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-cat-mocha.css) <br><br> Catppuccin Mocha Style by [Draff](https://github.com/ItsLogic) | ![preview-sidebery](https://github.com/user-attachments/assets/dec2d002-2257-47dc-84d1-7a35b013088d) |
 
+---
 
-Another way to import Sidebery Styling:
+### For best compatibility Make sure you have pinned tabs settings as such:
+
+![sidebery](https://github.com/user-attachments/assets/c012bf97-e4f4-4539-96dd-b6d60d61e036)
+
+
+### Another way to import Sidebery Styling:
 
 1. Grab the [sidebery-default.json](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-default.json) (already in your chrome/theme folder).
 2. Goto Sidebery Settings > goto the `Sync` Section.
