@@ -21,7 +21,8 @@ To use Sidebery as your default Tabs Management:
 
 Another way to import Sidebery Styling:
 
-1. In Sidebery Settings, navigate to the Sync Section.
-2. Import the `sidebery-default.json`, reset settings first if importing bugs out.
+1. Grab the [sidebery-default.json](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-default.json) (already in your chrome/theme folder).
+2. Goto Sidebery Settings > goto the `Sync` Section.
+3. Import the `sidebery-default.json`, reset settings first if needed.
 
 ![1](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/3bbc954e-aeba-416b-955e-da5aac9d4446)
