@@ -2,15 +2,26 @@
 
 To use Sidebery as your default Tabs Management:
 
-1. Import one of the Sidebery styles below, through Sidebery's settings page.
-2. (Optional) Enable `ultima.vertical.hide` on the about:config page to get rid of the tabs bar.
-3. If importing doesn't fully apply everything, try resetting Sidebery to default first, then reload the add-on. Then import the json.
+- You may want to remove the native tabs bar.
+  - You can do that with `ultima.vertical.hide` on the about:config page.
+- You'll need to grab one of the Sidebery configurations below.
+  - They should all be located in your chrome/theme folder, but you can click them in the table below to see/copy/paste it.
 
-![1](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/3bbc954e-aeba-416b-955e-da5aac9d4446)
+1. Goto Sidebery Settings (Configure Panel)
+2. Goto the Style Editor Section
+3. Paste the CSS (code) inside
+
 
 | Sidebery Data                            | Preview                      |
 |------------------------------------------|------------------------------|
-| `sidebery-default.json` <br><br> For the default dark and light mode color-schemes. <br><br> ℹ️ It is also located inside of your `theme` folder | ![explorer_Iyz3pZjiWT](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/0b73c1d5-7c41-464c-b6a2-839d8485dfdc) |
-| `sidebery-alt-dark.css` <br><br> Alternate Dark Style by [frandmb](https://github.com/frandmb)  | ... |
-| `sidebery-cat-mocha.css` <br><br> Catppuccin Mocha Style by [Draff](https://github.com/ItsLogic) | ![preview-sidebery](https://github.com/user-attachments/assets/dec2d002-2257-47dc-84d1-7a35b013088d) |
+| [sidebery-default.css](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-default.css) <br><br> `sidebery-default.json` <br><br> For the default dark and light mode color-schemes. <br><br> | ![explorer_Iyz3pZjiWT](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/0b73c1d5-7c41-464c-b6a2-839d8485dfdc) |
+| [sidebery-alt-dark.css](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-alt-dark.css) <br><br> Alternate Dark Style by [frandmb](https://github.com/frandmb)  | ... |
+| [sidebery-cat-mocha.css](https://github.com/soulhotel/FF-ULTIMA/blob/next-release/theme/sidebery-cat-mocha.css) <br><br> Catppuccin Mocha Style by [Draff](https://github.com/ItsLogic) | ![preview-sidebery](https://github.com/user-attachments/assets/dec2d002-2257-47dc-84d1-7a35b013088d) |
 
+
+Another way to import Sidebery Styling:
+
+1. In Sidebery Settings, navigate to the Sync Section.
+2. Import the `sidebery-default.json`, reset settings first if importing bugs out.
+
+![1](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/3bbc954e-aeba-416b-955e-da5aac9d4446)
