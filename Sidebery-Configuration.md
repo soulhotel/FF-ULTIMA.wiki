@@ -11,6 +11,12 @@ To use Sidebery as your default Tabs Management:
 2. Goto the Style Editor Section
 3. Paste the CSS (code) inside
 
+<details><summary>pic</summary>
+
+![sidebery 2](https://github.com/user-attachments/assets/45ea700d-c701-4c98-9d12-d75e6796edfc)
+
+</details>
+
 
 | Sidebery Data                            | Preview                      |
 |------------------------------------------|------------------------------|
