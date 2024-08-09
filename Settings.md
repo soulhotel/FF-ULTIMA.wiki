@@ -34,4 +34,5 @@ FF Ultima applies all of it's customization by filtering through user preference
 | ultima.OS.(etc)                      | For linux title buttons to render correctly, select your DE | ... |
 | ultima.OS.mac                        | This can be used regardless of OS, to simulate left side titlebar buttons. Mac Users will automatically have correct placement.  | ![os mac](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/66226d4f-0a10-4c25-be5e-4d244c29ae92) |
 | toolkit.tabbox.switchByScrolling     | When enabled, you can scroll through the tabs bar to switch up and down between them. <br><br> ℹ️ Depending on your workflow, you may like this preference. | ... |
+| browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled | enable to use firefoxs custom new tab backgrounds setting | 🚧 |
 | ... | ... |
