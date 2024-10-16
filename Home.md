@@ -1,3 +1,5 @@
+#### :warning:  *Wiki will be updated on schedule for Firefox 133 - November 26, 2024*
+
 # Welcome to the FF Ultima Wiki
 
 IF you cant find what you are looking for, submit an issue or browse [previous ones](https://github.com/soulhotel/FF-ULTIMA/issues?q=is%3Aissue+is%3Aclosed).
