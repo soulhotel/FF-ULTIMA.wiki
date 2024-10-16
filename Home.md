@@ -24,10 +24,10 @@ FF Ultima cycles between dark and light mode themes depending on your System's C
 
 ## Adaptive-tab-color extension?
 
-- Unsupported.
+- Unsupported. (planned for FF Ultima 2.0)
 
 ## No close button for the tabs?
 
-- Enable the close button through the about:config page. Read the [Settings](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings) Wiki for detail.
+- Enable the close button through the about:config page. Read the [Settings](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings) Wiki for detail. (Outdated - close buttons are unaffected in Firefox versions 131+)
 
 
