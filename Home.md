@@ -6,7 +6,7 @@ IF you cant find what you are looking for, submit an issue or browse [previous o
 
 Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
-# FAQ
+# F.A.Q.
 
 ## My settings keep resetting 🙃!?
 
