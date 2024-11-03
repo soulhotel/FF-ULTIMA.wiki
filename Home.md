@@ -16,8 +16,9 @@ Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
 > The user.js file is responsible for adding user-preferences/custom-settings into your Firefox Browser, in this case, the custom settings that you can change within FF Ultima; When Firefox starts up, it reads the user.js file (inside of the Profile Folder) and takes all of the preferences inside of it. So, if you leave the user.js file in the Profile Folder, every time you restart Firefox these settings will be read over and over again, resetting the settings inside.
 
-## What does FF Ultima offer
-###### Well the list is long...
+## What does FF Ultima have to offer?
+###### Well, the list is long..
+
 - Accessibility.
   - The ability to toggle almost all of the settings and styles on or off, one New Tab away.
   - Vertical Tabs optimization for browsing large amounts of tabs while using little screen real estate.
