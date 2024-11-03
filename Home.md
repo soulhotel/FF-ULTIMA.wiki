@@ -1,4 +1,6 @@
->[!WARNING]
+>[!TIP]
+> **A Briefing on FF Ultima - Welcome to the Wiki**
+>
 > :accessibility: *Wiki will be updated on schedule for Firefox 133 - November 26, 2024*
 >
 > IF you cant find what you are looking for, post an issue or browse [previous ones](https://github.com/soulhotel/FF-ULTIMA/issues?q=is%3Aissue).
