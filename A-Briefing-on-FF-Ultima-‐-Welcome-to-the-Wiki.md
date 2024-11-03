@@ -1,14 +1,13 @@
-#### :warning:  *Wiki will be updated on schedule for Firefox 133 - November 26, 2024*
-
-# Welcome to the FF Ultima Wiki
-
-IF you cant find what you are looking for, submit an issue or browse [previous ones](https://github.com/soulhotel/FF-ULTIMA/issues?q=is%3Aissue+is%3Aclosed).
-
-Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
+>[!WARNING]
+> :accessibility: *Wiki will be updated on schedule for Firefox 133 - November 26, 2024*
+>
+> IF you cant find what you are looking for, post an issue or browse [previous ones](https://github.com/soulhotel/FF-ULTIMA/issues?q=is%3Aissue).
+>
+> Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
 # F.A.Q.
 
-## My settings keep resetting 🙃!?
+### My settings keep resetting 🙃!?
 
 - After following the [installation instructions](https://github.com/soulhotel/FF-ULTIMA#installation), you should **not** have a user.js file inside of your Profile Folder.
 - The user.js file is a one-time thing, you only need it when installing the theme for the first time.
@@ -16,7 +15,9 @@ Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
 > The user.js file is responsible for adding user-preferences/custom-settings into your Firefox Browser, in this case, the custom settings that you can change within FF Ultima; When Firefox starts up, it reads the user.js file (inside of the Profile Folder) and takes all of the preferences inside of it. So, if you leave the user.js file in the Profile Folder, every time you restart Firefox these settings will be read over and over again, resetting the settings inside.
 
-## What does FF Ultima have to offer?
+---
+
+### What does FF Ultima have to offer?
 > Well, the list is long..
 
 - Accessibility.
@@ -39,7 +40,9 @@ Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
   - If that isn't enough, Users can go to the add-on store and use their favorite Themes with FF Ultima.
   - If that isn't enough, Users can create their own color-schemes and integrate them right into the FF Ultima settings.
 
-## How do I switch the Dark/Light Modes?
+---
+
+### How do I switch the Dark/Light Modes?
 
 FF Ultima cycles between dark and light mode themes depending on your System's Current Color Mode.
 - Windows > Settings > Personalize
@@ -48,7 +51,9 @@ FF Ultima cycles between dark and light mode themes depending on your System's C
 - Linux (KDE) > System Settings > Global Theme
 > If you change your dark/light [color-scheme](https://github.com/soulhotel/FF-ULTIMA/wiki/Color-Schemes) in the about:config page, the automatic theming will use those preferences.
 
-## Adaptive-tab-color extension?
+---
+
+### Adaptive-tab-color extension?
 
 - Unsupported. (planned for FF Ultima 2.0)
 
