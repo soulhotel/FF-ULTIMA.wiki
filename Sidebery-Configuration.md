@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/9d67dea5-f9dc-4c5b-a0d4-a48e081d8dd2
 
 # A custom Sidebery theme for FF Ultima (optional)
 
-To use Sidebery as your default Tabs Management, grab one of the Sidebery configurations below.
+To use a themed Sidebery with FF Ultima, just grab one of the Sidebery configurations below.
 > They should all be located in your chrome/theme folder, but you can click them in the table below to see/copy/paste it.
 
 1. Go to Sidebery Settings (Configure Panel)
