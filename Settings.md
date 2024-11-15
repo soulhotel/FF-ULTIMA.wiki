@@ -10,10 +10,10 @@ To access theme settings:
 
 Preference Guide:
 - Tab settings
-- Sidebar Settings (not the Vertical Tabs bar)
+- Sidebar Settings (not Vertical Tabs)
 - URL bar Settings
-- Top bar settings (menubar, navbar)
-- Alternative Style Settings (spacing, theming, icons)
+- Top bar(s) settings
+- Alternative Style Settings
 - Useful Settings (You may want to know about!)
 
 ## Tab Settings
@@ -73,7 +73,7 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 
 ---
 
-## Sidebar Settings (not the Vertical Tabs bar)
+## Sidebar Settings (not Vertical Tabs)
 
 ⚙️ <u>**Autohide/Show Side Bar**
 - `ultima.sidebery.autohide` `ultima.sidebar.autohide`
