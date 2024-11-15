@@ -13,7 +13,8 @@ Preference Guide:
 - Sidebar Settings (not the Vertical Tabs bar)
 - URL bar Settings
 - Top bar settings (menubar, navbar)
-- Alternative Style Settings
+- Alternative Style Settings (spacing, theming, icons)
+- Useful Settings (You may want to know about!)
 
 ## Tab Settings
 
@@ -39,7 +40,7 @@ Preference Guide:
 - Great for Sidebery *only* setups.
 <details><summary>Click to see 🖼️</summary>
 
-![disabletabbar](https://github.com/user-attachments/assets/a62b200c-bc14-4abf-aead-dcd9a0cb0b1a)
+https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 </details>
 
 ⚙️ <u>**Smaller Compact Tabs (Vertical Tabs)**
@@ -56,7 +57,10 @@ Preference Guide:
 - Tab groups allows you to group tabs into categories/colors for organization, and collapse them to save screen space.
 <details><summary>Click to see 🖼️</summary>
 
-[![disabletabbar](https://github.com/user-attachments/assets/a62b200c-bc14-4abf-aead-dcd9a0cb0b1a)](https://github.com/user-attachments/assets/a8b2ba18-5315-48c1-a0ec-0f0b1da9a317)
+
+https://github.com/user-attachments/assets/7993504b-6599-4d5e-b1c3-f8d029cb2eb6
+
+https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 </details>
 
 ⚙️ <u>**Tab Containers Options**
@@ -64,7 +68,7 @@ Preference Guide:
 - Choose one of the options.
 <details><summary>Click to see 🖼️</summary>
 
-[![disabletabbar](https://github.com/user-attachments/assets/a62b200c-bc14-4abf-aead-dcd9a0cb0b1a)](https://github.com/user-attachments/assets/a8b2ba18-5315-48c1-a0ec-0f0b1da9a317)
+![tc1](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/6b867554-6e9c-41a3-9c96-9ebc14d15b42) ![tc2](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/15fb335d-e9fa-402e-83a9-0ddd67581f94) ![tc3](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/afda38b4-5c4b-4093-b98f-63c138af2023)
 </details>
 
 ---
@@ -84,10 +88,9 @@ Preference Guide:
 ⚙️ <u>**Longer Sidebar**
 - `ultima.sidebar.longer`
 - Increases the maximum width/size of the second Sidebar
-
 <details><summary>Click to see 🖼️</summary>
 
-🚧
+...
 </details>
 
 ---
@@ -96,7 +99,6 @@ Preference Guide:
 
 ⚙️ <u>**Alternative URL style**
 - `ultima.xstyle.urlbar`
-
 <details><summary>Click to see 🖼️</summary>
 
 ![prev](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/6dcf6a31-c5cd-4b34-9885-9cb6022afb02)
@@ -105,7 +107,6 @@ Preference Guide:
 ⚙️ <u>**URL Bar Look and Feel**
 - `ultima.urlbar.suggestions` `ultima.urlbar.centered` `ultima.urlbar.hidebuttons`
 - Toggle urlbar suggestions on/off, center the urlbar text, hide urlbar buttons unless hovered
-
 <details><summary>Click to see 🖼️</summary>
 
 ...
@@ -113,11 +114,10 @@ Preference Guide:
 
 ---
 
-## Top bar settings (menubar, navbar, window controls)
+## Top bar Settings (menubar, navbar, window controls)
 
 ⚙️ <u>**Toggle Window Controls**
 - `ultima.disable.windowcontrols.button`
-
 <details><summary>Click to see 🖼️</summary>
 
 ![disablewincontrols](https://github.com/user-attachments/assets/d796809a-eaf7-4872-9ff1-9e1a0d734108)
@@ -125,20 +125,66 @@ Preference Guide:
 
 ⚙️ <u>**Toggle All-Tabs-Button**
 - `ultima.disable.alltabs.button`
-
 <details><summary>Click to see 🖼️</summary>
 
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
 </details>
 
-###### <p align="right">(click images for bigger resolution)</p>
+⚙️ <u>**Extension Panel Theming**
+- `ultima.theme.extensions`
+<details><summary>Click to see 🖼️</summary>
+
+![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9)
+</details>
+
+⚙️ <u>**Menu Bar Theming**
+- `ultima.theme.menubar`
+<details><summary>Click to see 🖼️</summary>
+
+...
+</details>
+
+---
+
+## Alternative Style Settings (spacing, theming, icons)
+
+⚙️ <u>**Compact Spacing**
+- `ultima.spacing.compact`
+
+<details><summary>Click to see 🖼️</summary>
+
+![compactsp](https://github.com/user-attachments/assets/70921f63-d78b-4dd2-b080-38fd9969f982)
+</details>
 
 
-| ultima.theme.extensions              | Extensions-Panel theme, compact-icons or default list-view | ![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9) |
+⚙️ <u>**Toggle Custom Icons**
+- `ultima.theme.icons`
 
-| ultima.spacing.compact                | No margins, borders, or rounded corners | ![themesquared](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/ba858526-3178-462c-9bf0-4be3e4bc9ab0) |
-| ultima.spacing.compact.tabs                | Vertical tabs become smaller letting you view more on one screen | ![themesquared](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/ba858526-3178-462c-9bf0-4be3e4bc9ab0) |
+<details><summary>Click to see 🖼️</summary>
 
-| toolkit.tabbox.switchByScrolling     | When enabled, you can scroll through the tabs bar to switch up and down between them. <br><br> ℹ️ Depending on your workflow, you may like this preference. | ... |
-| browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled | enable to use firefoxs custom new tab backgrounds setting | 🚧 |
-| ... | ... |
+...
+</details>
+
+⚙️ <u>**Swap Theme Colors (for addon themes)**
+- `ultima.theme.color.swap`
+
+<details><summary>Click to see 🖼️</summary>
+
+...
+</details>
+
+⚙️ <u>**Private Mode Declutter**
+- `ultima.xstyle.private`
+- Simply clear up the Private Mode Window Page
+
+<details><summary>Click to see 🖼️</summary>
+
+...
+</details>
+
+## Useful Settings (You may want to know about!)
+
+- `browser.tabs.groups.enabled` to use the new tab grouping feature, categorize, seperate and collapse tabs in groups!
+- `toolkit.tabbox.switchByScrolling` to switch between tabs via scrollwheel
+- `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` to set custom new tab page backgrounds
+- `browser.tabs.hoverPreview.enabled` view an image preview of a hovered tab
