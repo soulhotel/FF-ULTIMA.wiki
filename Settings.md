@@ -9,11 +9,11 @@ To access theme settings:
 4. Type `ultima` or `user.theme` to view the list
 
 Index:
-- [Tabs](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#tab-settings)
-- [Side bar (not VertTabs)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#sidebar-settings-not-vertical-tabs)
+- [Tabs Settings](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#tab-settings)
+- [Side bar Settings (not Vertical Tabs)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#sidebar-settings-not-vertical-tabs)
 - [URL bar](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#url-bar-settings)
-- [Top bar(s)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#top-bar-settings-menubar-navbar-window-controls)
-- [Alternative Style's](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#alternative-style-settings-spacing-theming-icons)
+- [Top bar(s) (menubar, navbar, window controls)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#top-bar-settings-menubar-navbar-window-controls)
+- [Alternative Style's (icons, colors, spacing)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#alternative-style-settings-spacing-theming-icons)
 - [Useful Settings (You may want!)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#useful-settings-you-may-want-to-know-about)
 
 
@@ -77,7 +77,7 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 
 
 
-# Sidebar Settings (not Vertical Tabs)
+# Sidebar Settings (not VertTabs)
 
 ⚙️ <u>**Autohide/Show Side Bar**
 - `ultima.sidebery.autohide` `ultima.sidebar.autohide`
@@ -122,7 +122,7 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 
 
 
-# Top bar Settings (menubar, navbar, window controls)
+# Top bar Settings
 
 ⚙️ <u>**Toggle Window Controls**
 - `ultima.disable.windowcontrols.button`
@@ -156,7 +156,7 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 
 
 
-# Alternative Style Settings (spacing, theming, icons)
+# Alternative Style Settings
 
 ⚙️ <u>**Compact Spacing**
 - `ultima.spacing.compact`
@@ -194,7 +194,7 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 
 ---
 
-# Useful Settings (You may want to know about!)
+# Useful Settings (You may want!)
 
 - `browser.tabs.groups.enabled` to use the new tab grouping feature, categorize, seperate and collapse tabs in groups!
 - `toolkit.tabbox.switchByScrolling` to switch between tabs via scrollwheel
