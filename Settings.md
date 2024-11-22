@@ -32,6 +32,7 @@ Index:
 
 ⚙️ <u>**Autohide/Show Vertical Tabs**
 - `ultima.tabs.autohide`
+- Press the sidebar button to keep it collapsed (icons only view).
 <details><summary>Click to see 🖼️</summary>
 
 ![tabautohide](https://github.com/user-attachments/assets/ca9d116c-6138-458a-952e-f12985925818)
