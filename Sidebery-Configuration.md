@@ -4,13 +4,12 @@
 
 # How to use Sidebery *only* (No Vertical-tab bar)
 
-Since the visibility of the `new` Vertical-tabs is toggled by a `new` Sidebar button on the navigation bar, you need to press it (once) to remove the vertical tab bar and using the `ultima.disable.verticaltab.bar` preference makes it easier.
+1. Open Sidebery
+2. Enable `ultima.disable.verticaltab.bar` to completely hide the Vertical tab bar.
+3. (Optional) Enable `ultima.disable.verticaltab.bar.withindicator` to add a quick-access tab near the bottom of your browser.
+> `ultima.disable.verticaltab.bar.withindicator` allows you to still access the Vertical tab bar, if you ever want to quickly switch to other sidebars like (history, bookmarks, etc)
 
-On the bright side if you ever need to switch to a different sidebar you can use the button to quickly do so then go back to just Sidebery. See the video below.
-
-
-https://github.com/user-attachments/assets/9d67dea5-f9dc-4c5b-a0d4-a48e081d8dd2
-
+https://github.com/user-attachments/assets/497a0905-78d5-4d6d-9d92-6f80cffdeccf
 
 
 # A custom Sidebery theme for FF Ultima (optional)
