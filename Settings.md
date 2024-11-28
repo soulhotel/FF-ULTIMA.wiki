@@ -125,6 +125,15 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 
 # Top bar Settings
 
+⚙️ <u>**Navbar Autohiding**
+- `ultima.navbar.autohide`
+- Autohide the navigation bar, this will also autohide the bookmark bar, menu bar, and *if* using tabs on top layout, the tab bar.
+- The URL bar view stays visible through hover, through pressing ctrl+L, or if the User is currently typing/searching.
+<details><summary>Click to see 🖼️</summary>
+
+https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
+</details>
+
 ⚙️ <u>**Toggle Window Controls**
 - `ultima.disable.windowcontrols.button`
 <details><summary>Click to see 🖼️</summary>
