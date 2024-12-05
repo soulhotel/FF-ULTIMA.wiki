@@ -26,6 +26,7 @@
   - Downsizing the clutter shown with default Firefox (extension panel, url bar, compact spacing).
   - The ability to autohide/show the sidebars and vertical tabs saving even more screen real estate.
   - Cursor Pointers applied to certain buttons for ease of sight accessibility.
+  - Multi-width adjustments in the Navigation-bar for portrait displays, small width Windows.
   - OS support for all.
 
 - Modernity.
