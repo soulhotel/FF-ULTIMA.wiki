@@ -46,10 +46,10 @@ With this, we will first enable the theme, then create it in real-time. Change `
 
 3. custom new tab page background
    - name your background after the theme: `dracula.png` (jpg,etc)
-   - put the background in `chrome/theme/site-icons/`dracula.png
+   - put the background in `chrome/theme/pic/`dracula.png
    - open > `chrome/themes/all-color-schemes-newtab.css`
    - enter your theme into the list.
-   - if you have no background, use any background in the site-icons folder.
+   - if you have no background, use any background in the `chrome/theme/pic/` folder.
    
 <details><summary>(Click me) 🖼️ Preview of the list format</summary>
 
