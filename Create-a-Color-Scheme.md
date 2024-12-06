@@ -63,7 +63,7 @@ With this, we will first enable the theme, then create it in real-time. Change `
 - open > `chrome/theme` folder
 - Make a copy of `all-global-theme-catppuccin.css` (for dark mode)
 - Or make a copy of `all-global-theme-gruvbox-l.css` (for light mode)
-- It doesnt matter which one you copy, but these two above are configured very well for new colors.
+- It doesn't matter which foundation you pick, just make sure to copy a dark theme if making dark, light if light.
 - Rename the copy > all-global-theme-`dracula`.css
 - Line 18 to line 55 - are all of the colors that make the color-scheme.
 - Choose your colors.
