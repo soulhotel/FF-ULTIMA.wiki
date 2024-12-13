@@ -14,6 +14,7 @@ Index:
 - [URL bar](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#url-bar-settings)
 - [Top bar(s) (menubar, navbar, window controls)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#top-bar-settings-menubar-navbar-window-controls)
 - [Alternative Style's (icons, colors, spacing)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#alternative-style-settings-spacing-theming-icons)
+- [Custom Wallpapers](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#using-custom-wallpapers)
 - [Useful Settings (You may want!)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#useful-settings-you-may-want-to-know-about)
 
 
@@ -214,6 +215,19 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 ---
 
+# Using Custom Wallpapers
+
+- `user.theme.wallpaper` set one to true to use it
+- This can be taken a step further by replacing the wallpapers in the `chrome/theme/pic` folder - with your own
+- If you want to replace the fullmoon.png, simply rename your own wallpaper to fullmoon.png, then put it in the folder
+
+<details><summary>Click to see 🖼️</summary>
+
+https://github.com/user-attachments/assets/78214069-b60a-4454-a80f-8e72855b11d4
+</details>
+
+---
+
 # Useful Settings (You may want!)
 
 - `browser.tabs.groups.enabled` to use the new tab grouping feature, categorize, seperate and collapse tabs in groups!
@@ -222,7 +236,6 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 - `browser.tabs.hoverPreview.enabled` view an image preview of a hovered tab
 
 ---
-
 
 
 
