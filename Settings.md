@@ -217,7 +217,7 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 # Using Custom Wallpapers
 
-- `user.theme.wallpaper` set one to true to use it
+- choosing one of the `user.theme.wallpaper` options, lets you override your default wallpaper and the wallpapers selected in the New Tab Page settings
 - This can be taken a step further by replacing the wallpapers in the `chrome/theme/pic` folder - with your own
 - If you want to replace the fullmoon.png, simply rename your own wallpaper to fullmoon.png, then put it in the folder
 
@@ -232,8 +232,9 @@ https://github.com/user-attachments/assets/78214069-b60a-4454-a80f-8e72855b11d4
 
 - `browser.tabs.groups.enabled` to use the new tab grouping feature, categorize, seperate and collapse tabs in groups!
 - `toolkit.tabbox.switchByScrolling` to switch between tabs via scrollwheel
-- `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` to set custom new tab page backgrounds
+- `browser.newtabpage.activity-stream.newtabWallpapers.v2.enabled` to set more custom New Tab Page wallpapers
 - `browser.tabs.hoverPreview.enabled` view an image preview of a hovered tab
+- `browser.newtabpage.activity-stream.improvesearch.handoffToAwesomebar` to disable the New Tab Page search bar
 
 ---
 
