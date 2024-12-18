@@ -176,14 +176,8 @@ future feature, no designed yet
 
 <details><summary>Click to see 🖼️</summary>
 
-Old:
-
-![compactsp](https://github.com/user-attachments/assets/70921f63-d78b-4dd2-b080-38fd9969f982)
-
-Improved:
 
 https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
-
 
 </details>
 
