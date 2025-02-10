@@ -1,8 +1,8 @@
-## How to Update...
+# How to Update...
 - [How to update your user preferences](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
 - [How to update your user preferences](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
 
-## How to Update to a newer version.
+# How to Update to a newer version.
 
 1. Grab whatever the [latest version](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) of the theme is.
 2. Read the Release Page, you don't want to miss any important details.
@@ -17,7 +17,7 @@
 
 ---
 
-## How to Update your user preferences. (about:config page)
+# How to Update your user preferences. (about:config page)
 
 > ℹ️ When a New Version of FF Ultima releases, you may notice in the change-log that there are new settings added to the theme.
 
