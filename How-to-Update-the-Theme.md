@@ -1,8 +1,23 @@
-## How to update to a newer version.
+## How to Update...
+- [How to update your user preferences](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
+- [How to update your user preferences](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
 
-> todo
+## How to Update to a newer version.
 
-## How to update your user preferences. (about:config page)
+1. Grab whatever the [latest version](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) of the theme is.
+2. Read the Release Page, you don't want to miss any important details.
+3. Delete the theme-files that are inside of <ins>your</ins> chrome folder (Empty your chrome folder).
+4. Replace those files with the latest version of the theme.
+5. Reapply the user.js file if needed. Like if the latest version has new settings.
+6. Just like the [Installation Instructions](https://github.com/soulhotel/FF-ULTIMA#installation) on the Main Page.
+
+![image](https://github.com/user-attachments/assets/f542697b-7e1f-45cc-9c38-dd85fe68859a)
+
+![image](https://github.com/user-attachments/assets/41e31b42-ccec-40c2-82ca-6f8b7a2a846f)
+
+---
+
+## How to Update your user preferences. (about:config page)
 
 > ℹ️ When a New Version of FF Ultima releases, you may notice in the change-log that there are new settings added to the theme.
 
