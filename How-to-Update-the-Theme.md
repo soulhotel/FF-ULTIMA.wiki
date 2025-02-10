@@ -8,14 +8,10 @@
 2. Read the Release Page, you don't want to miss any important details.
 3. Delete the theme-files that are inside of <ins>your</ins> chrome folder (Empty your chrome folder).
 4. Replace those files with the latest version of the theme.
-5. Reapply the user.js file if needed. Like if the latest version has new settings.
-6. Just like the [Installation Instructions](https://github.com/soulhotel/FF-ULTIMA#installation) on the Main Page.
+5. Just like the [Installation Instructions](https://github.com/soulhotel/FF-ULTIMA#installation) on the Main Page, you simply replace the old files with the new. Reapply the user.js file if needed, like if the latest version has new settings.
 
 ![image](https://github.com/user-attachments/assets/f542697b-7e1f-45cc-9c38-dd85fe68859a)
 
-![image](https://github.com/user-attachments/assets/41e31b42-ccec-40c2-82ca-6f8b7a2a846f)
-
----
 
 # How to Update your user preferences. (about:config page)
 
