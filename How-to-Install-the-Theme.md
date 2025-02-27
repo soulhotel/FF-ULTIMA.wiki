@@ -1,6 +1,6 @@
 > :construction: wip
 
-Installing is very simple. It involves grabbing the latest/preferred version of FF-Ultima from the Release Page. And putting it inside of your Firefox Profiles folder.
+Installing is very simple. It involves grabbing the latest/preferred version of FF-Ultima from the Release Page. And putting it inside of your Firefox Profile folder.
 
 FF Ultima is a userChrome Theme. And userChrome themes work by communicating with a `chrome folder` located in your `Firefox Profile folder`. Think of userChrome as your User Interface for custom theming. This folder typically holds `.css` files with the purpose of customizing elements of the Browser.
 
