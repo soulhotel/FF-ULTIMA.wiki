@@ -9,8 +9,8 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 <details>
 <summary>Finding your Profile Folder (This is where the theme files go)</summary>
 
-
-### There are two easy ways to find your Profile Folder, choose one:
+>
+**There are two easy ways to find your Profile Folder, choose one:**
 
 1. Go to the about:support page/url.
 2. Open directory
@@ -48,7 +48,8 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 
 ## Installation.
 
-###### ⬇️ Choose *one* of the installation methods below. ⬇️
+>
+**⬇️ Choose *one* of the installation methods below. ⬇️**
 
 <details><summary>The Easy Way</summary>
 
@@ -60,13 +61,13 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 6. <ins>**Wait** for Firefox to open</ins>, then delete the `user.js` file.
 7. Go to `about:config` and search for `ultima` to see all of your settings.
 
-###### :warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset or unless told otherwise :).
+:warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset or unless told otherwise :).
 </details>
 
 <details><summary>The Hard Way</summary>
 
->
-###### This method involves using Git and the Terminal - allowing easy install and updates. Harder for the less technical of people.
+> This method involves using Git and the Terminal - allowing easy install and updates. Harder for the less technical of people.
+
 1. Open a terminal in your Profiles `chrome` folder.
 2. Or in the terminal, navigate to your Profiles chrome folder `cd your\profile-folder\chrome`.
 3. In the terminal, git clone the repo to install/update to the latest version:
@@ -91,9 +92,8 @@ git clone https://github.com/soulhotel/FF-ULTIMA.git chrome
 8. **Wait** for Firefox to open, then delete the `user.js` file.
 9. Go to `about:config` and search for `ultima` to see all of your settings.
 
-###### :warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset :).
+> :warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset :).
 
 </details>
 
-
-###### :accessibility: Reading the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) is always recommended. When new versions of the theme come out - and they include new preferences in the about:config page, you may want to open the new user.js file and compare it to your current settings. You can either add the settings manually in the about:config page... or reapply the included user.js to get the new settings... or load your own editted user.js file that adds the new settings while keeping any other settings you've changed the same way. 
+:accessibility: Reading the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) is always recommended. When new versions of the theme come out - and they include new preferences in the about:config page, you may want to open the new user.js file and compare it to your current settings. You can either add the settings manually in the about:config page... or reapply the included user.js to get the new settings... or load your own editted user.js file that adds the new settings while keeping any other settings you've changed the same way. 
