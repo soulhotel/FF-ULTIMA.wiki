@@ -1,5 +1,3 @@
-# How to Install FF Ultima
-
 > :construction: wip
 
 Installing is very simple. It involves grabbing the latest/preferred version of FF-Ultima from the Release Page. And putting it inside of your Firefox Profiles folder.
