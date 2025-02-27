@@ -4,6 +4,10 @@ Installing is very simple. It involves grabbing the latest/preferred version of 
 
 FF Ultima is a userChrome Theme. And userChrome themes work by communicating with a `chrome folder` located in your `Firefox Profile folder`. Think of userChrome as your User Interface for custom theming. This folder typically holds `.css` files with the purpose of customizing elements of the Browser.
 
+>
+>
+>
+
 ## First time?
 
 <details>
@@ -46,6 +50,10 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 
 </details>
 
+>
+>
+>
+
 ## Installation.
 
 >
@@ -53,6 +61,7 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 
 <details><summary>The Easy Way</summary>
 
+>
 1. Download the latest version on the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest).
 2. Copy everything in the ffultima.zip into your `chrome` folder.
 3. For first time installation, you need to apply the `user.js` to firefox to access the theme settings.
@@ -61,21 +70,16 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 6. <ins>**Wait** for Firefox to open</ins>, then delete the `user.js` file.
 7. Go to `about:config` and search for `ultima` to see all of your settings.
 
-:warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset or unless told otherwise :).
+> :warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset or unless told otherwise :).
 </details>
 
 <details><summary>The Hard Way</summary>
 
-> This method involves using Git and the Terminal - allowing easy install and updates. Harder for the less technical of people.
+>
+This method involves using Git and the Terminal - allowing easy install and updates. Harder for the less technical of people.
 
-1. Open a terminal in your Profiles `chrome` folder.
-2. Or in the terminal, navigate to your Profiles chrome folder `cd your\profile-folder\chrome`.
-3. In the terminal, git clone the repo to install/update to the latest version:
 ```
 # WINDOWS
-
-# 1. Navigate to your Firefox Profile Folder
-# 2. Git clone FF-Ultima into a `chrome` folder
 
 cd C:\Users\You\AppData\Roaming\Mozilla\Firefox\Profiles\YourProfileFolder
 git clone https://github.com/soulhotel/FF-ULTIMA.git chrome
@@ -86,11 +90,13 @@ git clone https://github.com/soulhotel/FF-ULTIMA.git chrome
 cd ~/.mozilla/firefox/YourProfileFolder
 git clone https://github.com/soulhotel/FF-ULTIMA.git chrome
 ```
-5. In your chrome folder you'll have a file named `user.js`.
-6. Move the `user.js` file <ins>OUT of the chrome folder and INTO your Profile Folder.</ins>
-7. Restart Firefox.
-8. **Wait** for Firefox to open, then delete the `user.js` file.
-9. Go to `about:config` and search for `ultima` to see all of your settings.
+1. Navigate to your Firefox Profile Folder
+2. Git clone FF-Ultima into a `chrome` folder
+3. In the chrome folder you'll have a file named `user.js`.
+4. Move the `user.js` file <ins>OUT of the chrome folder and INTO your Profile Folder.</ins>
+5. Restart Firefox.
+6. **Wait** for Firefox to open, then delete the `user.js` file.
+7. Go to `about:config` and search for `ultima` to see all of your settings.
 
 > :warning: You only need to touch the user.js when installing the theme for the first time. It's function is to enable userChrome and add theme settings to the about:config page. Do not copy the user.js file into the Profile Folder <ins>if you are just updating the theme to a new version</ins>. Unless you want all of your saved settings to be reset :).
 
