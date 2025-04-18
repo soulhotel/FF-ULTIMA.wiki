@@ -12,10 +12,9 @@
 https://github.com/user-attachments/assets/497a0905-78d5-4d6d-9d92-6f80cffdeccf
 
 
-# A custom Sidebery theme for FF Ultima (optional)
+# Custom Sidebery themes for FF Ultima (optional)
 
-To use a themed Sidebery with FF Ultima, just grab one of the Sidebery configurations below.
-> They should all be located in your chrome/theme folder, but you can click them in the table below to see/copy/paste it.
+To use a themed Sidebery with FF Ultima, just grab one of the Sidebery configurations below. They're all inside of your chrome/theme folder too. Note: Feel free to recommend your own custom themes, this is optional.
 
 1. Go to Sidebery Settings (Configure Panel)
 2. Go to the Style Editor Section
