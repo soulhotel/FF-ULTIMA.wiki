@@ -54,8 +54,6 @@ FF Ultima cycles between dark and light mode themes depending on your System's C
 
 ---
 
-### Adaptive-tab-color extension?
 
-- Unsupported. (planned for FF Ultima 2.0)
 
 
