@@ -1,8 +1,8 @@
 <ins>Adaptive Tab Color configuration
 
-Still a work in progress, it's a bit difficult to get just right in a theme with so many options, cases for addon themes being in use and switching between color-schemes, etc. But it's stable, and adjust well to 95% of websites.
+Still a work in progress, it's a bit difficult to get it *just right* in a theme with so many options... there are filters for add-on themes being in use and switching between color-schemes, etc. But it's stable, and adjust well to 95% of websites.
 
-Here's how it's done.
+Here's how you can use it.
 
 1. Disable all `user.themes`, enable `user.theme.adaptive`
 
