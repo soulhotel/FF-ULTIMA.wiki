@@ -1,6 +1,7 @@
 # How to Update...
 - [How to update to a newer version](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
-- [How to update your user preferences](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
+- [How to update your settings (user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
+- [How to update your settings (manually)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
 
 ## How to Update to a newer version.
 
@@ -10,7 +11,7 @@
 4. Place the latest version files into the chrome folder.
 5. Just like[the How to Install Wiki/Guide](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Install-the-Theme), you simply replace the old files with the new. Reapply the user.js file if needed (like if the latest version has new settings)
 
-## How to Update your Settings. (if needed)
+## How to Update your Settings (user.js)
 
 ℹ️ Sometimes there are New Settings when a new version of the theme releases. (Always read the change-log!)
 
@@ -25,6 +26,8 @@
 4. Now you have the new settings.
 
 :warning: But doing this will also reset your other theme settings if you've changed them. So... You can also add the new settings manually, which will leave your other theme settings untouched.
+
+## How to Update your Settings (manually)
 
 To add new settings manually:
 1. Type `about:config` in your URL bar
