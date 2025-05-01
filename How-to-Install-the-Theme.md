@@ -11,7 +11,6 @@
 <details>
 <summary>Finding your Profile Folder (where the theme files go)</summary>
 
->
 ###### 🛈 Two ways to find your Profile Folder. Choose one: 🛈
 1. Go to the about:support page/url.
 2. Open directory
@@ -19,7 +18,7 @@
 
 <img src="https://github.com/user-attachments/assets/e520eb35-f09c-4925-92f6-44be4ec18d51" width="850" />
 
->
+
 1. Go to the about:profiles page/url.
 2. If you have multiple firefox profiles, make sure you are working with the right one.
 3. Open directory
@@ -32,7 +31,6 @@
 <summary>Initial Setup</summary>
 
 ###### 🛈 This is mostly for first time Installation: 🛈
-
 - [x] If your Profile Folder does not have a `chrome` folder, create one.
 - [x] If your Profile Folder already has a `chrome` folder, empty it.
 - [x] The theme will automatically enable userChrome stylesheets via user.js
@@ -53,7 +51,6 @@
 <details><summary>The Easy Way</summary>
 
 ###### 🛈 Autoconfig Users should download the Source instead of the release Zip 🛈
-
 1. Download the latest version on the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest).
 2. Copy everything in the ffultima.zip into your `chrome` folder.
 3. For first time installation, you need to apply the `user.js` to firefox to access the theme settings.
