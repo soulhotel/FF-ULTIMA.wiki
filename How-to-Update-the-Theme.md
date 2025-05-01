@@ -27,17 +27,17 @@
 ## Applying a new user.js
 
 🛈 This is a quick reminder of how to apply the user.js, from the installation instructions  🛈
-
 1. After grabbing the new version of the theme.
-1. Copy the new user.js file from the `chrome` folder.
-2. Paste it into your Profile Folder.
-2. Restart Firefox
-3. Delete the user.js file from the Profile Folder **only after** firefox is restarted.
-4. Now you have the new settings.
+2. Copy the new user.js file from the `chrome` folder.
+3. Paste it into your Profile Folder.
+4. Restart Firefox.
+5. Delete the user.js file from the Profile Folder **only after** firefox is restarted.
+6. Now you have the new settings.
+7. Don't forget to delete the user.js file ⚠️ or your settings will be reset everytime you open firefox.
 
 ## How to Update your Settings (manually)
 
-To add new settings manually:
+🛈 To add new settings manually: 🛈
 1. Type `about:config` in your URL bar
 2. Type the new settings from the change-log that you want to add to your theme
 3. Then press the `+` button to enable them.
