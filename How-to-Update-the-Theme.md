@@ -1,9 +1,9 @@
-# How to Update...
-- [How to update to a newer version](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
-- [How to update your settings (user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#applying-a-new-userjs)
-- [How to update your settings (manually)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-settings-manually)
+# How to Update the Theme...
+- [How to Update to a newer version](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
+- [How to Update settings (user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#applying-a-new-userjs)
+- [How to Update settings (manually)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-settings-manually)
 
-## How to Update to a newer version.
+# How to Update to a newer version.
 
 - If there is a New Version of the theme released, you can be notified by `watching` the repository.
 - Or by checking the Home Page. Especially when a new version of Firefox Releases.
@@ -24,7 +24,7 @@
 - 🛈 `A.` will reset theme settings to their default value. 🛈
 - 🛈 But, you can always edit the user.js file first, or keep a copy of your own with your personal configuration.
 
-## Applying a new user.js
+# Applying a new user.js
 
 🛈 This is a quick reminder of how to apply the user.js, from the installation instructions  🛈
 1. After grabbing the new version of the theme.
@@ -35,7 +35,7 @@
 6. Now you have the new settings.
 7. Don't forget to delete the user.js file ⚠️ or your settings will be reset everytime you open firefox.
 
-## How to Update your Settings (manually)
+# How to Update your settings (manually)
 
 🛈 To add new settings manually: 🛈
 1. Type `about:config` in your URL bar
