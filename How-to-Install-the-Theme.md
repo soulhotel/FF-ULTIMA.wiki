@@ -44,7 +44,7 @@ FF Ultima is a userChrome Theme. And userChrome themes work by communicating wit
 
 ...
 
-- Typically userChrome themes require the user to also enable stylesheets in the about:config page, but this will be automatically handled through an included user.js file. More below.
+- Typically userChrome themes require the user to also enable stylesheets in the about:config page, but the theme will automatically do this via user.js. More below.
 
 ...
 
