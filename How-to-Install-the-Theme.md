@@ -11,6 +11,7 @@
 <details>
 <summary>Finding your Profile Folder (where the theme files go)</summary>
 
+>
 ###### 🛈 Two ways to find your Profile Folder. Choose one: 🛈
 1. Go to the about:support page/url.
 2. Open directory
