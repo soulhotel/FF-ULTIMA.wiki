@@ -1,31 +1,39 @@
 # How to Update...
 - [How to update to a newer version](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
-- [How to update your settings (user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
+- [How to update your settings (user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#applying-a-new-user.js)
 - [How to update your settings (manually)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-user-preferences-aboutconfig-page)
 
 ## How to Update to a newer version.
 
-1. Grab whatever the [latest version](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) of the theme is.
-2. Read the Release Page, you don't want to miss any important details.
-3. Delete the older version of the theme (empty the chrome folder).
-4. Place the latest version files into the chrome folder.
-5. Just like[the How to Install Wiki/Guide](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Install-the-Theme), you simply replace the old files with the new. Reapply the user.js file if needed (like if the latest version has new settings)
+- If there is a New Version of the theme released, you can be notified by `watching` the repository.
+- Or by checking the Home Page. Especially when a new version of Firefox Releases.
+- From there you can just follow the normal [Installation Instructions](https://github.com/soulhotel/FF-ULTIMA?tab=readme-ov-file#installation).
 
-## How to Update your Settings (user.js)
+![image](https://github.com/user-attachments/assets/2ecdee0f-8463-440a-aef2-be9564a1d927)
 
-ℹ️ Sometimes there are New Settings when a new version of the theme releases. (Always read the change-log!)
+- :accessibility: Reading the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) is recommended (maybe even mandatory).
+- It's organized in a way that tells you what you need to know.
+- What's new, whats old, whats been fixed, new settings, user.js required or not.
+- :warning: but user.js ALWAYS required for first time installation ;).
 
-<img src="https://github.com/user-attachments/assets/59a6c58a-9943-49ac-9932-62bb4c236c90" width="900" />
+![image](https://github.com/user-attachments/assets/1972c8ee-895e-4a35-81f2-628bd4bb86b9)
 
->
-ℹ️ In such a case, you'll need to add those new settings to the about:config page. That's where the user.js comes in. Every packaged version of the theme will have an up-to-date user.js settings file. You can use the updated user.js to retrieve new settings. The method is the same as installing the theme for the first time:
+- If a New Release shows new settings in or "user.js required". You have two options:
+- A. Either apply the new user.js in your Profile Folder. (easy)
+- B. Or add the settings into your about:config page manually. (easy)
+- 🛈 `A.` will reset theme settings to their default value. 🛈
+- 🛈 But, you can always edit the user.js file first, or keep a copy of your own with your personal configuration.
 
-1. Move the user.js to your Profile Folder
+## Applying a new user.js
+
+🛈 This is a quick reminder of how to apply the user.js, from the installation instructions  🛈
+
+1. After grabbing the new version of the theme.
+1. Copy the new user.js file from the `chrome` folder.
+2. Paste it into your Profile Folder.
 2. Restart Firefox
-3. Delete the user.js file **after** firefox is restarted.
+3. Delete the user.js file from the Profile Folder **only after** firefox is restarted.
 4. Now you have the new settings.
-
-:warning: But doing this will also reset your other theme settings if you've changed them. So... You can also add the new settings manually, which will leave your other theme settings untouched.
 
 ## How to Update your Settings (manually)
 
