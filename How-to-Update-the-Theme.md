@@ -2,7 +2,7 @@
 - [How to Update settings (with user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme#how-to-update-settings-with-userjs)
 - [How to Update settings (manually)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-settings-manually)
 
-# How to Update to a newer version.
+# How to Update to a newer version
 
 - If there is a New Version of the theme released, you can be notified by `watching` the repository.
 - Or by checking the Home Page. Especially when a new version of Firefox Releases.
