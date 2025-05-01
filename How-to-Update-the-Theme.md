@@ -1,5 +1,5 @@
 - [How to Update to a newer version](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-to-a-newer-version)
-- [How to Update settings (user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#applying-a-new-userjs)
+- [How to Update settings (apply user.js)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#applying-a-new-userjs)
 - [How to Update settings (manually)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme/#how-to-update-your-settings-manually)
 
 # How to Update to a newer version.
