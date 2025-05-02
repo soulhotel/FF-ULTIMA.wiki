@@ -9,9 +9,9 @@ To access theme settings:
 
 - [Tabs](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#tab-settings)
 - [Side bar (not Vertical Tabs)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#sidebar-settings-not-vertical-tabs)
+- [Top bar(s) (menubar, navbar, window controls)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#top-bar-settings)
 - [URL bar](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#url-bar-settings)
-- [Top bar(s) (menubar, navbar, window controls)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#top-bar-settings-menubar-navbar-window-controls)
-- [Alternative Style's (icons, colors, spacing)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#alternative-style-settings-spacing-theming-icons)
+- [Alternative Style's (icons, colors, spacing)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#alternative-style-settings)
 - [Custom Wallpapers](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#using-custom-wallpapers)
 - [Useful Settings (You may want!)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#useful-settings-you-may-want-to-know-about)
 
