@@ -58,7 +58,7 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
 </details>
 <details>
-<summary>ultima.disable.verticaltab.bar, ultima.disable.verticaltab.bar.withindicator</summary>
+<summary>ultima.disable.verticaltab.bar ➕ ultima.disable.verticaltab.bar.withindicator</summary>
 
 > GREAT FOR SIDEBERY ONLY SETUPS
 
@@ -67,7 +67,7 @@ https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
 https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 </details>
 <details>
-<summary>ultima.xstyle.newtabbutton.ontop.i, ultima.xstyle.newtabbutton.ontop.ii</summary>
+<summary>ultima.xstyle.newtabbutton.ontop.i ➕ ultima.xstyle.newtabbutton.ontop.ii</summary>
 
 > OPTION 1 - NEW TAB BUTTON ON TOP, OPTION 2 - NEW TAB BUTTON UNDER PINNED TABS
 
@@ -75,7 +75,7 @@ https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
 
 </details>
 <details>
-<summary>ultima.xstyle.tabgroups.i, ultima.xstyle.tabgroups.ii, ultima.xstyle.tabgroups.with.colormix</summary>
+<summary>ultima.xstyle.tabgroups.i ➕ ultima.xstyle.tabgroups.ii ➕ ultima.xstyle.tabgroups.with.colormix</summary>
 
 > CHOOSE i OR ii, WITH colormix OR NOT.
 
@@ -84,7 +84,7 @@ https://github.com/user-attachments/assets/7993504b-6599-4d5e-b1c3-f8d029cb2eb6
 https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 </details>
 <details>
-<summary>ultima.xstyle.containertabs.i, ultima.xstyle.containertabs.ii, ultima.xstyle.containertabs.iii</summary>
+<summary>ultima.xstyle.containertabs.i ➕ ultima.xstyle.containertabs.ii ➕ ultima.xstyle.containertabs.iii</summary>
 
 > CHOOSE ONE OPTION
 
@@ -113,7 +113,7 @@ https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 
 </details>
 <details>
-<summary>ultima.disable.verticaltab.bar, ultima.disable.verticaltab.bar.withindicator</summary>
+<summary>ultima.disable.verticaltab.bar ➕ ultima.disable.verticaltab.bar.withindicator</summary>
 
 > GREAT FOR SIDEBERY ONLY SETUPS
 
