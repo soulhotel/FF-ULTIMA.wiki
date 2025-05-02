@@ -157,6 +157,15 @@ wip
 https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 </details>
 <details>
+<summary>ultima.navbar.windowcontrols</summary>
+
+> THEME WINDOW-CONTROLS LIKE <ins>STANDARD TRAFFIC LIGHTS</ins> OR <ins>CARL TRAFFIC LIGHTS</ins> BELOW
+
+- standard traffic lights on Windows ![image](https://github.com/user-attachments/assets/a55158d3-a7e7-45e4-8abe-70c3b4773722)
+- carl themed traffic lights on Linux ![image](https://github.com/user-attachments/assets/f5113ead-abe1-4052-bbfb-31e7cf754d64)
+
+</details>
+<details>
 <summary>ultima.xstyle.bookmarks.autohide</summary>
 
 > AUTOHIDE BOOKMARK BAR, WITH COLOR SCHEME MATCHING VISUAL
