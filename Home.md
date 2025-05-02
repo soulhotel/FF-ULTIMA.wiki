@@ -11,7 +11,7 @@
 
 - After following the [installation instructions](https://github.com/soulhotel/FF-ULTIMA#installation), you should **not** have a user.js file inside of your Profile Folder.
 - The user.js file is a one-time thing, you only need it when installing the theme for the first time.
-- Or if the theme were to add new options to the about:config page in an [updated release](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme) (But that doesnt really happen often).
+- Or if the theme were to add new settings to the about:config page in an [updated release](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme).
 
 > The user.js file is responsible for adding user-preferences/custom-settings into your Firefox Browser, in this case, the custom settings that you can change within FF Ultima; When Firefox starts up, it reads the user.js file (inside of the Profile Folder) and takes all of the preferences inside of it. So, if you leave the user.js file in the Profile Folder, every time you restart Firefox these settings will be read over and over again, resetting the settings inside.
 
