@@ -1,6 +1,7 @@
 - [How to use Sidebery without the Vertical-tab bar](https://github.com/soulhotel/FF-ULTIMA/wiki/Sidebery-Configuration/#how-to-use-sidebery-only-no-vertical-tab-bar)
-- [Custom Sidebery theme for FF Ultima](https://github.com/soulhotel/FF-ULTIMA/wiki/Sidebery-Configuration/#a-custom-sidebery-theme-for-ff-ultima-optional)
-- [How to Create your own Sidebery Theme]()
+- [Sidebery Color Schemes](https://github.com/soulhotel/FF-ULTIMA/wiki/Sidebery-Configuration#sidebery-color-schemes-optional)
+- [For best compatibility](https://github.com/soulhotel/FF-ULTIMA/wiki/Sidebery-Configuration#for-best-compatibility-sidebery-settings)
+- [For even more control](https://github.com/soulhotel/FF-ULTIMA/wiki/Sidebery-Configuration#for-even-more-control)
 
 ## How to use Sidebery *only* (No Vertical-tab bar)
 
@@ -28,4 +29,3 @@ https://github.com/user-attachments/assets/38df6a16-157e-4378-b340-cdda5d48b2ba
 🛈 Scroll down to `Other` in the Sidebery Style Editor. FF Ultima `uc` variables are recognized and editable.
 
 ![Sidebery Style Editor](https://github.com/user-attachments/assets/7e87b15f-6fa4-4660-8262-88bab256e0e1)
-
