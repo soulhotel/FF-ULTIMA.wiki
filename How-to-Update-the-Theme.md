@@ -20,8 +20,8 @@
 - If a New Release shows new settings in or "user.js required". You have two options:
 - A. Either apply the new user.js in your Profile Folder. (easy)
 - B. Or add the settings into your about:config page manually. (easy)
-- 🛈 `A.` will reset theme settings to their default value.
-- 🛈 But, you can always edit the user.js file first, or keep a copy of your own with your personal configuration.
+- `A.` 🛈 will reset theme settings to their default value.
+- `A.` 🛈 But you can always edit the settings (true/false) inside the user.js before applying it -- or keep a copy of your own with your personal configuration.
 
 # How to Update settings (with user.js)
 🛈 This is a quick reminder of how to apply the user.js, from the installation instructions  🛈
