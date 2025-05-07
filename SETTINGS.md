@@ -18,6 +18,8 @@ To access theme settings:
 
 ## Tab Settings
 
+
+
 <details>
 <summary>tabs vertical or horizontal</summary>
 
@@ -26,6 +28,9 @@ To access theme settings:
 https://github.com/user-attachments/assets/ba5f1e26-4ca9-4cdc-882f-b937c7ab660c
 
 </details>
+
+
+
 <details>
 <summary>autohide vertical tabs</summary>
 
@@ -34,6 +39,9 @@ https://github.com/user-attachments/assets/ba5f1e26-4ca9-4cdc-882f-b937c7ab660c
 https://github.com/user-attachments/assets/fb36e5e9-50b7-4c1d-9536-3ce43f72c65a
 
 </details>
+
+
+
 <details>
 <summary>ultima.tabs.belowURLbar</summary>
 
@@ -42,6 +50,10 @@ https://github.com/user-attachments/assets/fb36e5e9-50b7-4c1d-9536-3ce43f72c65a
 https://github.com/user-attachments/assets/12a4cf26-a686-4a54-9fd2-216fafa132ac
 
 </details>
+
+
+
+
 <details>
 <summary>ultima.spacing.compact.tabs</summary>
 
@@ -50,6 +62,10 @@ https://github.com/user-attachments/assets/12a4cf26-a686-4a54-9fd2-216fafa132ac
 https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
 </details>
+
+
+
+
 <details>
 <summary>ultima.disable.alltabs.button</summary>
 
@@ -57,6 +73,9 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
 </details>
+
+
+
 <details>
 <summary>ultima.disable.verticaltab.bar ➕ ultima.disable.verticaltab.bar.withindicator</summary>
 
@@ -66,6 +85,22 @@ https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
 
 https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 </details>
+
+
+
+
+<details>
+<summary>ultima.disable.verticaltab.bar.notprivate</summary>
+
+> DISABLE THE VERTICAL TAB BAR, EXCEPT FOR IN PRIVATE MODE WINDOWS
+
+Setting `ultima.disable.verticaltab.bar.notprivate` to disable the vertical tab bar, but keep it when in Private Mode Windows #292 @whatsnewsisyphus
+
+https://github.com/user-attachments/assets/f1c5732b-ea2e-428c-86c9-7292ab7411fe
+</details>
+
+
+
 <details>
 <summary>ultima.xstyle.newtabbutton.ontop.i ➕ ultima.xstyle.newtabbutton.ontop.ii</summary>
 
@@ -74,6 +109,10 @@ https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
 
 </details>
+
+
+
+
 <details>
 <summary>ultima.xstyle.tabgroups.i ➕ ultima.xstyle.tabgroups.ii ➕ ultima.xstyle.tabgroups.with.colormix</summary>
 
@@ -83,6 +122,10 @@ https://github.com/user-attachments/assets/7993504b-6599-4d5e-b1c3-f8d029cb2eb6
 
 https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 </details>
+
+
+
+
 <details>
 <summary>ultima.xstyle.containertabs.i ➕ ultima.xstyle.containertabs.ii ➕ ultima.xstyle.containertabs.iii</summary>
 
@@ -94,6 +137,12 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 
 </details>
 
+
+
+
+
+
+
 ## Sidebar Settings (not Vertical Tabs)
 
 <details>
@@ -104,6 +153,8 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 https://github.com/user-attachments/assets/bbd5cd62-b29c-41cd-b1db-ea463abcedc8
 
 </details>
+
+
 <details>
 <summary>ultima.sidebery.autohide</summary>
 
@@ -112,6 +163,9 @@ https://github.com/user-attachments/assets/bbd5cd62-b29c-41cd-b1db-ea463abcedc8
 https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 
 </details>
+
+
+
 <details>
 <summary>ultima.disable.verticaltab.bar ➕ ultima.disable.verticaltab.bar.withindicator</summary>
 
@@ -119,6 +173,9 @@ https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 
 https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 </details>
+
+
+
 <details>
 <summary>ultima.sidebar.seperator</summary>
 
@@ -126,6 +183,9 @@ https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 
 https://github.com/user-attachments/assets/537f41b0-f43f-466f-b24c-dc8519c99f46
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.sidebar.theming</summary>
 
@@ -133,6 +193,9 @@ https://github.com/user-attachments/assets/537f41b0-f43f-466f-b24c-dc8519c99f46
 
 https://github.com/user-attachments/assets/8e19e8e3-c705-4a07-ae37-b7202dcf79b1
 </details>
+
+
+
 <details>
 <summary>ultima.sidebery.expandon.inactive.windows</summary>
 
@@ -140,12 +203,19 @@ https://github.com/user-attachments/assets/8e19e8e3-c705-4a07-ae37-b7202dcf79b1
 
 https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 </details>
+
+
+
 <details>
 <summary>ultima.sidebery.automatic.theming</summary>
 
 > AUTOMATICALLY APPLY COLORS TO SIDEBERY WITHOUT NEEDING THE SIDEBERY.CSS OR .JSON OR IMPORT
 wip
 </details>
+
+
+
+
 
 ## Top bar Settings
 
@@ -156,6 +226,9 @@ wip
 
 https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 </details>
+
+
+
 <details>
 <summary>ultima.navbar.windowcontrols</summary>
 
@@ -165,6 +238,9 @@ https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 - carl themed traffic lights on Linux ![image](https://github.com/user-attachments/assets/f5113ead-abe1-4052-bbfb-31e7cf754d64)
 
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.bookmarks.autohide</summary>
 
@@ -173,12 +249,18 @@ https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 https://github.com/user-attachments/assets/ab5fc9d5-0114-4ba9-8d07-4fbc8b27b541
 
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.bookmarks.centered</summary>
 
 https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.bookmarks.fading</summary>
 
@@ -187,6 +269,9 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 </details>
+
+
+
 <details>
 <summary>ultima.navbar.windowcontrols</summary>
 
@@ -197,6 +282,9 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 ![Image](https://github.com/user-attachments/assets/4d04d204-023c-4c7c-b4e8-72237538d122)
 </details>
+
+
+
 <details>
 <summary>ultima.disable.windowcontrols.button</summary>
 
@@ -204,16 +292,25 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 ![disablewincontrols](https://github.com/user-attachments/assets/d796809a-eaf7-4872-9ff1-9e1a0d734108)
 </details>
+
+
+
 <details>
 <summary>ultima.disable.alltabs.button</summary>
 
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
 </details>
+
+
+
 <details>
 <summary>ultima.theme.extensions</summary>
 
 ![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9)
 </details>
+
+
+
 
 ## URL bar Settings
 
@@ -225,6 +322,9 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 https://github.com/user-attachments/assets/c7c8efde-e693-40f7-bc8a-b6fea94f578b
 
 </details>
+
+
+
 <details>
 <summary>ultima.urlbar.hidebuttons</summary>
 
@@ -233,12 +333,18 @@ https://github.com/user-attachments/assets/c7c8efde-e693-40f7-bc8a-b6fea94f578b
 https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
 </details>
+
+
+
 <details>
 <summary>ultima.urlbar.suggestions</summary>
 
 ...
 
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.urlbar</summary>
 
@@ -246,6 +352,8 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
 ![prev](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/6dcf6a31-c5cd-4b34-9885-9cb6022afb02)
 </details>
+
+
 
 
 ## Alternative Style Settings
@@ -257,6 +365,9 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
 https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.newtab.rounded</summary>
 
@@ -264,6 +375,9 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 ![new tab rounded elements](https://github.com/user-attachments/assets/ddc4da6f-6975-4f61-a8cd-cf734b7354d0)
 </details>
+
+
+
 <details>
 <summary>ultima.xstyle.private</summary>
 
@@ -271,11 +385,17 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 ![image](https://github.com/user-attachments/assets/aca4afd4-8bdb-47b5-98e9-7bcfddd68a23)
 </details>
+
+
+
 <details>
 <summary>ultima.theme.extensions</summary>
 
 ![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9)
 </details>
+
+
+
 <details>
 <summary>ultima.theme.color.swap</summary>
 
@@ -283,6 +403,9 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 [![Unsaved Image 22](https://github.com/user-attachments/assets/f83c03e0-fe51-4f13-a27d-ebea72ed0509)](https://youtu.be/jYbccJ1nXzk)
 </details>
+
+
+
 
 ## Using Custom Wallpapers
 
@@ -294,6 +417,9 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 https://github.com/user-attachments/assets/f2d564fb-5382-4696-a219-660c6b96c8ae
 
 </details>
+
+
+
 
 ## Useful Settings (You may want!)
 
