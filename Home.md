@@ -1,7 +1,7 @@
 >[!TIP]
-> **A Briefing on FF Ultima - Welcome to the Wiki**
+> **Welcome to the Wiki**
 >
-> IF you cant find what you are looking for, post an issue or browse [previous ones](https://github.com/soulhotel/FF-ULTIMA/issues?q=is%3Aissue).
+> IF you still can't find what you're looking for, [post an issue](https://github.com/soulhotel/FF-ULTIMA/issues?q=is%3Aissue).
 >
 > Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
