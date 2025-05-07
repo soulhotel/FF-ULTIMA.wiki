@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/497a0905-78d5-4d6d-9d92-6f80cffdeccf
 
 ## Sidebery Color Schemes (optional)
 
-🛈 Since FF Ultima 2.1; Sidebery theming is automated through `user.theme.sidebery`. This setting will automatically apply your current Color Scheme colors to Sidebery. With some additional css adjustments. If you ever want to change Sidebery theme, either change your Color Scheme (user.theme.) or turn off `user.theme.sidebery`.
+🛈 Since FF Ultima 2.1; Sidebery theming is automated through `user.theme.sidebery`. This setting will automatically apply your current Color Scheme colors to Sidebery. With some additional css adjustments, no further action needed. But if you ever want to change Sidebery theme, either change your Color Scheme `user.theme.` or turn off `user.theme.sidebery`. You can still modify it in Sidebery's Style Editor too (scroll down to see how).
 
 https://github.com/user-attachments/assets/38df6a16-157e-4378-b340-cdda5d48b2ba
 
@@ -30,8 +30,8 @@ https://github.com/user-attachments/assets/38df6a16-157e-4378-b340-cdda5d48b2ba
 
 ## For even more(!) control:
 
-🛈 Scroll down to `Other` in the Sidebery Style Editor. FF Ultima `uc` variables are recognized and editable.
+🛈 Scroll down to `Other` in the Sidebery Style Editor. FF Ultima `uc` variables are recognized and editable. I haven't tested these much but it was a surprise to see Sidebery can pull up the variables from userChrome.
 
 ![Sidebery Style Editor](https://github.com/user-attachments/assets/7e87b15f-6fa4-4660-8262-88bab256e0e1)
 
-🛈 While Sidebery isn't a dependency for FF Ultima, I did give it a little more attention to detail while re-theming it for 2.1. And It does look great now. Doesn't it.
+🛈 While Sidebery isn't a dependency for FF Ultima, I did give it a little more attention to detail while re-theming it for 2.1. And It does look great now. Doesn't it?
