@@ -188,6 +188,16 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 </details>
 <details>
+<summary>ultima.navbar.windowcontrols</summary>
+
+> Custom window controls such as:
+- ultima.navbar.windowcontrols.carl
+- ultima.navbar.windowcontrols.trafficlights
+- ultima.navbar.windowcontrols.whiteout
+
+![Image](https://github.com/user-attachments/assets/4d04d204-023c-4c7c-b4e8-72237538d122)
+</details>
+<details>
 <summary>ultima.disable.windowcontrols.button</summary>
 
 > HIDE WINDOW CONTROLS (- O X)
