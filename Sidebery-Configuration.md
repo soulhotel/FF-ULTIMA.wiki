@@ -24,6 +24,10 @@ https://github.com/user-attachments/assets/38df6a16-157e-4378-b340-cdda5d48b2ba
 
 ![sidebery](https://github.com/user-attachments/assets/c012bf97-e4f4-4539-96dd-b6d60d61e036)
 
+![Screenshot_20250507_045918](https://github.com/user-attachments/assets/62ab45f8-fd58-4501-80c5-36a691986c1a)
+
+
+
 ## For even more(!) control:
 
 🛈 Scroll down to `Other` in the Sidebery Style Editor. FF Ultima `uc` variables are recognized and editable.
