@@ -1,6 +1,6 @@
 ## A list of all `Settings/Preferences`
 
-> FF Ultima applies all of its features by filtering through user preferences (example: `ultima.navbar.autohide`) found on the about:config page. This allows You, the User, a bit of freedom in how you use the theme. Combining different preferences can achieve multiple layouts and interesting results. Below you will find a list of every setting found in the theme, as well as what it will do, how you can use it, and a gif/vid preview.
+> FF Ultima applies all of its features by filtering through user preferences (example: `ultima.navbar.autohide`) found on the about:config page. This allows You, the User, a bit of freedom in how you use the theme. Combining different preferences can achieve multiple layouts and interesting results. Below is a list of every setting found in the theme. CLICK SETTINGS BELOW FOR VIDEO/PREVIEW.
 
 To access theme settings:
 1. Open Firefox
