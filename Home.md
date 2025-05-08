@@ -5,6 +5,8 @@
 >
 > Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
+![gif](https://github.com/user-attachments/assets/dc1882e6-6543-41bd-aff7-ded2b96ffb97)
+
 # F.A.Q.
 
 ### My settings keep resetting 🙃!?
