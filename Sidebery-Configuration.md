@@ -5,6 +5,8 @@
 
 ## How to use Sidebery *only* (No Vertical-tab bar)
 
+🛈 Since Firefox 138, `sidebery autohide` pushes the browser content to the side when hovering it. This is default behavior. You can change this to overlay browser content by disabling the vertical tab bar. Here's how:
+
 1. Open Sidebery
 2. Enable `ultima.disable.verticaltab.bar` to completely hide the Vertical tab bar.
 3. (Optional) Enable `ultima.disable.verticaltab.bar.withindicator` to keep the verttabbar accessible.
