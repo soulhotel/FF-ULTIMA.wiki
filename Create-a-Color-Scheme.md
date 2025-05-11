@@ -24,10 +24,12 @@ With this, we will first enable the theme, then create it in real-time. Change `
 ### Enabling the Color Scheme
 
 1. open > chrome/`user.js`
-   - at the top, you will see the 'color schemes' section.
-   - enter your theme into the list.
-   - user_pref("user.theme.dark.`dracula`", true);
-   - this will enter your theme into the about:config page.
+   - to add your theme to the about:config page.
+   - at the top of user.js, you will see the 'color schemes' section.
+   - add your theme to the list:
+```
+user_pref("user.theme.dark.`dracula`", true);
+```
 
 <details><summary>(Click me) 🖼️ Preview of the list format</summary>
 
@@ -35,21 +37,24 @@ With this, we will first enable the theme, then create it in real-time. Change `
 </details>
 
 2. open > chrome/themes/`all-color-schemes.css`
+   - to link your theme file to the about:config setting
    - enter your theme into the list.
-   - @import url('all-global-theme-`dracula`.css') (-moz-bool-pref: "user.theme.dark.`dracula`");
-   - this will take your theme file, and apply it to the browser when enabled.
+```
+@import url('all-global-theme-`dracula`.css') -moz-pref ("user.theme.dark.`dracula`");
+```
+   
   
 <details><summary>(Click me) 🖼️ Preview of the list format</summary>
 
-![2024-07-16_20-52](https://github.com/user-attachments/assets/0d2af3ab-8e4f-4407-a6e4-774051de770f)
+![image](https://github.com/user-attachments/assets/04fe3c88-5ae3-4029-850b-4bb263374afe)
 </details>
 
 3. custom new tab page wallpaper
-   - name your background after the theme: `dracula.png` (jpg,etc)
+   - name your background after the theme: `dracula.png` (or .jpg)
    - put the background in `chrome/theme/pic/`dracula.png
    - open > `chrome/themes/all-color-schemes-wallpapers.css`
    - enter your theme into the list.
-   - if you have no background, use any background in the `chrome/theme/pic/` folder.
+   - if you have no wallpaper, use any background in the `chrome/theme/pic/` folder.
    
 <details><summary>(Click me) 🖼️ Preview of the list format</summary>
 
@@ -72,9 +77,8 @@ With this, we will first enable the theme, then create it in real-time. Change `
 - But the freedom is yours to create a Theme however you want it.
 - To see and use your theme, you still need to enable it in about:config.
 - So, restart firefox.
-- Go to about:config > and type in your theme: user.theme.dark.dracula
+- Go to about:config > and type in your theme: `user.theme.dark.dracula`
 - Press the `+` Plus button. To enable it.
-
 
 ### Using the Browser Toolbox to see & edit your Color Scheme in real-time.
 
