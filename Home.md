@@ -26,15 +26,15 @@
   - The ability to toggle almost all of the settings and styles on or off, one New Tab away.
   - Vertical Tabs optimization for browsing large amounts of tabs while using little screen real estate.
   - Downsizing the clutter shown with default Firefox (extension panel, url bar, compact spacing).
-  - The ability to autohide/show the sidebars and vertical tabs saving even more screen real estate.
-  - Cursor Pointers applied to certain buttons for ease of sight accessibility.
-  - Multi-width adjustments in the Navigation-bar for portrait displays, small width Windows.
+  - The ability to autohide/show sidebars, verttab bars, navbars, etc. More screen space, while keeping them fully accessible.
+  - The use of cursors and shadows applied to certain elements for visual clarity.
+  - Multi-width adjustments within the navbar for portrait displays or small width Windows.
   - OS support for all.
 
 - Modernity.
   - FF Ultima's main goal is to modernize the Firefox browser. While Firefox is pretty modern already, from an aesthetic standpoint.. it just misses the mark.
   - A simple touch like rounded corners, which can be disabled.
-  - Or soft color palettes, less lines and borders.
+  - Or soft color palettes, less lines, less borders.
   - Custom made icons that enhance and blend in.
 
 - Color-Schemes.
