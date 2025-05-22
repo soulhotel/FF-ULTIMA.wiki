@@ -77,32 +77,22 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
 
 <details>
-<summary>ultima.disable.verticaltab.bar ➕ ultima.disable.verticaltab.bar.withindicator</summary>
+<summary>ultima.tabs.vertical.hide ➕ ultima.tabs.vertical.hide.in.screencorner ➕ ultima.tabs.vertical.hide.in.screenedge</summary>
 
-> GREAT FOR SIDEBERY ONLY SETUPS
+> GREAT FOR SIDEBERY ONLY SETUPS, hide vertical tabs completely, or at the bottom screen corner, or within the screen edge
+
+https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
+
+old style:
 
 https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
-
-https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
 </details>
 
 
 
 
 <details>
-<summary>ultima.disable.verticaltab.bar.notprivate</summary>
-
-> DISABLE THE VERTICAL TAB BAR, EXCEPT FOR IN PRIVATE MODE WINDOWS
-
-Setting `ultima.disable.verticaltab.bar.notprivate` to disable the vertical tab bar, but keep it when in Private Mode Windows #292 @whatsnewsisyphus
-
-https://github.com/user-attachments/assets/f1c5732b-ea2e-428c-86c9-7292ab7411fe
-</details>
-
-
-
-<details>
-<summary>ultima.xstyle.newtabbutton.ontop.i ➕ ultima.xstyle.newtabbutton.ontop.ii</summary>
+<summary>ultima.tabs.newtabbutton.ontop.1 ➕ ultima.tabs.newtabbutton.ontop.2</summary>
 
 > OPTION 1 - NEW TAB BUTTON ON TOP, OPTION 2 - NEW TAB BUTTON UNDER PINNED TABS
 
@@ -114,9 +104,9 @@ https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
 
 
 <details>
-<summary>ultima.xstyle.tabgroups.i ➕ ultima.xstyle.tabgroups.ii ➕ ultima.xstyle.tabgroups.with.colormix</summary>
+<summary>ultima.tabs.tabgroups.label.1 ➕ ultima.tabs.tabgroups.label.2 ➕ ultima.tabs.tabgroups.background</summary>
 
-> CHOOSE i OR ii, WITH colormix OR NOT.
+> Choose one of each to style the tab group label, or the background of tabs in a tab group
 
 https://github.com/user-attachments/assets/7993504b-6599-4d5e-b1c3-f8d029cb2eb6
 
@@ -136,6 +126,18 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 
 </details>
+
+
+
+<details>
+<summary>ultima.tabs.pinnedtabs.1</summary>
+
+> As of Firefox 140, pinned tabs are now limited to a scrollable box with limited size. I've reverted this change inside of ultima.tabs.pinnedtabs.style.1 899e820
+
+https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
+
+</details>
+
 
 <!--
 -----------------------------------------------------------------------------------------------------------------------
@@ -165,13 +167,16 @@ https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 </details>
 
 
-
 <details>
-<summary>ultima.disable.verticaltab.bar ➕ ultima.disable.verticaltab.bar.withindicator</summary>
+<summary>ultima.tabs.vertical.hide ➕ ultima.tabs.vertical.hide.in.screencorner ➕ ultima.tabs.vertical.hide.in.screenedge</summary>
 
-> GREAT FOR SIDEBERY ONLY SETUPS
+> GREAT FOR SIDEBERY ONLY SETUPS, hide vertical tabs completely, or at the bottom screen corner, or within the screen edge
 
-https://github.com/user-attachments/assets/a4f30990-143f-4aca-8d2a-121e87f0747c
+https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
+
+old style:
+
+https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
 </details>
 
 
@@ -229,6 +234,13 @@ wip
 https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 </details>
 
+<details>
+<summary>ultima.navbar.hidebuttons</summary>
+
+> to hide all navbar buttons excluding menus that are triggered, or download button when downloading d82e1cc
+
+![navbar hide buttons](https://github.com/user-attachments/assets/a6b169c5-a16f-46f3-bbd9-79c9ef654fa0)
+</details>
 
 
 <details>
@@ -244,7 +256,7 @@ https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 
 
 <details>
-<summary>ultima.xstyle.bookmarks.autohide</summary>
+<summary>ultima.navbar.bookmarks.autohide</summary>
 
 > AUTOHIDE BOOKMARK BAR, WITH COLOR SCHEME MATCHING VISUAL
 
@@ -255,7 +267,7 @@ https://github.com/user-attachments/assets/ab5fc9d5-0114-4ba9-8d07-4fbc8b27b541
 
 
 <details>
-<summary>ultima.xstyle.bookmarks.centered</summary>
+<summary>ultima.navbar.bookmarks.centered</summary>
 
 https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 
@@ -264,14 +276,13 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 
 
 <details>
-<summary>ultima.xstyle.bookmarks.fading</summary>
+<summary>ultima.navbar.bookmarks.fadout</summary>
 
 > BOOKMARKS BAR WILL FADE OUT OF VIEW WHEN NOT INTERACTING
 
 https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 </details>
-
 
 
 <details>
@@ -306,7 +317,7 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 
 <details>
-<summary>ultima.theme.extensions</summary>
+<summary>ultima.navbar.theme.extensionspanel</summary>
 
 ![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9)
 </details>
@@ -351,7 +362,7 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
 
 <details>
-<summary>ultima.xstyle.urlbar</summary>
+<summary>ultima.urlbar.transparent</summary>
 
 > TRANSPARENT URL BAR
 
@@ -374,7 +385,13 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 </details>
 
+<details>
+<summary>ultima.spacing.relaxed</summary>
 
+> More "comfy" spacing between browser content, goes well with Side View extensions and Ultra-Wide displays
+
+![Screenshot_20250520_225549](https://github.com/user-attachments/assets/dd41b966-c48e-405d-8378-30d76fc19734)
+</details>
 
 <details>
 <summary>ultima.spacing.compact.contextmenu ➕ ultima.spacing.relaxed.contextmenu</summary>
@@ -403,15 +420,6 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 ![image](https://github.com/user-attachments/assets/aca4afd4-8bdb-47b5-98e9-7bcfddd68a23)
 </details>
-
-
-
-<details>
-<summary>ultima.theme.extensions</summary>
-
-![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9)
-</details>
-
 
 
 <details>
