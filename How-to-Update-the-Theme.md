@@ -42,6 +42,11 @@
 
 https://github.com/user-attachments/assets/2c788a6b-9e79-4a6d-a0d5-a19a350b43fc
 
+# An "about:config" Overview
+
+🛈 Learn more about adding, changing, and removing settings from the advanced configuration url (about:config) 🛈
+
+https://www.whatismybrowser.com/guides/firefox/how-to-change-or-reset-advanced-setting
 
 
 
