@@ -23,7 +23,9 @@ To access theme settings:
 <details>
 <summary>tabs vertical or horizontal</summary>
 
-> RIGHT CLICK > VERTICAL TABS, OR, SIDEBAR SETTINGS > VERTICAL TABS
+>
+- RIGHT CLICK > VERTICAL TABS (OR..)
+- SIDEBAR SETTINGS > VERTICAL TABS
 
 https://github.com/user-attachments/assets/ba5f1e26-4ca9-4cdc-882f-b937c7ab660c
 
@@ -34,7 +36,8 @@ https://github.com/user-attachments/assets/ba5f1e26-4ca9-4cdc-882f-b937c7ab660c
 <details>
 <summary>autohide vertical tabs</summary>
 
-> SIDEBAR SETTINGS > EXPAND ON HOVER
+>
+- SIDEBAR SETTINGS > EXPAND ON HOVER
 
 https://github.com/user-attachments/assets/fb36e5e9-50b7-4c1d-9536-3ce43f72c65a
 
@@ -45,7 +48,8 @@ https://github.com/user-attachments/assets/fb36e5e9-50b7-4c1d-9536-3ce43f72c65a
 <details>
 <summary>ultima.tabs.belowURLbar</summary>
 
-> VERTICAL TABS SHOULD BE TURNED OFF
+>
+- When using horizontal tabs, toggle between tabs on top, or tabs under the urlbar
 
 https://github.com/user-attachments/assets/12a4cf26-a686-4a54-9fd2-216fafa132ac
 
@@ -57,7 +61,8 @@ https://github.com/user-attachments/assets/12a4cf26-a686-4a54-9fd2-216fafa132ac
 <details>
 <summary>ultima.spacing.compact.tabs</summary>
 
-> REDUCED THE SPACING BETWEEN TABS, SO YOU CAN SEE MORE TABS AT ONCE
+>
+- REDUCED THE SPACING BETWEEN TABS, SO YOU CAN SEE MORE TABS AT ONCE
 
 https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
@@ -69,7 +74,8 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 <details>
 <summary>ultima.disable.alltabs.button</summary>
 
-> HIDE THE ALL TABS BUTTON
+>
+- HIDE THE ALL TABS BUTTON
 
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
 </details>
@@ -79,7 +85,10 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 <details>
 <summary>ultima.tabs.vertical.hide ➕ ultima.tabs.vertical.hide.in.screencorner ➕ ultima.tabs.vertical.hide.in.screenedge</summary>
 
-> GREAT FOR SIDEBERY ONLY SETUPS, hide vertical tabs completely, or at the bottom screen corner, or within the screen edge
+>
+- Hide vertical tabs completely (great for Sidebery setups)
+- or hide them in at the bottom corner of screen
+- or hide them in the screen edge
 
 https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
 
@@ -94,7 +103,9 @@ https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
 <details>
 <summary>ultima.tabs.newtabbutton.ontop.1 ➕ ultima.tabs.newtabbutton.ontop.2</summary>
 
-> OPTION 1 - NEW TAB BUTTON ON TOP, OPTION 2 - NEW TAB BUTTON UNDER PINNED TABS
+>
+- 1 - NEW TAB BUTTON ON TOP
+- 2 - NEW TAB BUTTON UNDER PINNED TABS
 
 https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
 
@@ -106,11 +117,15 @@ https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
 <details>
 <summary>ultima.tabs.tabgroups.label.1 ➕ ultima.tabs.tabgroups.label.2 ➕ ultima.tabs.tabgroups.background</summary>
 
-> Choose one of each to style the tab group label, or the background of tabs in a tab group
+>
+- Style the label for your tab groups (choose 1)
 
 https://github.com/user-attachments/assets/7993504b-6599-4d5e-b1c3-f8d029cb2eb6
 
-https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
+- Style the background for the tabs in your tab group. (backgrounds can be combined &/or seperated)
+
+![tabgroups](https://github.com/user-attachments/assets/a5cfc33c-9627-48b7-8c96-798912b0a68e)
+
 </details>
 
 
@@ -119,7 +134,8 @@ https://github.com/user-attachments/assets/93a33d9a-ce3d-4442-81ba-ad8c90e1b268
 <details>
 <summary>ultima.xstyle.containertabs.i ➕ ultima.xstyle.containertabs.ii ➕ ultima.xstyle.containertabs.iii</summary>
 
-> CHOOSE ONE OPTION
+>
+- CHOOSE ONE OPTION
 
 ![tc1](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/6b867554-6e9c-41a3-9c96-9ebc14d15b42) ![tc2](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/15fb335d-e9fa-402e-83a9-0ddd67581f94) ![tc3](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/afda38b4-5c4b-4093-b98f-63c138af2023)
 
@@ -132,11 +148,39 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 <details>
 <summary>ultima.tabs.pinnedtabs.1</summary>
 
-> As of Firefox 140, pinned tabs are now limited to a scrollable box with limited size. I've reverted this change inside of ultima.tabs.pinnedtabs.style.1 899e820
-
-https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
+>
+- Restore unlimited size (height) to the pinned tab container. Reverting recent firefox change.
+...
 
 </details>
+
+
+
+<details>
+<summary>ultima.tabs.disable.update.dot</summary>
+
+>
+- HIDE THE UPDATE DOT THAT APPEARS ON UNSELECTED TABS
+
+![image](https://github.com/user-attachments/assets/a20a7749-1739-410b-bc9d-6ee27b1ccce7)
+
+</details>
+
+<details>
+<summary>ultima.tabs.vertical.hide.the.bottom.button ➕ ultima.tabs.vertical.hide.the.bottom.buttons.off.hover</summary>
+
+>
+- CHOOSE ONE.
+- `hide.the.bottom.button` will hide all action buttons at the bottom of vertical tabs (except for Settings)
+- `hide.the.bottom.buttons.off.hover` will hide all action buttons (except for Settings) until you hover over the vertical tabs
+
+![Vid_20250529_174426](https://github.com/user-attachments/assets/c84d3411-1f7b-4a5d-86ac-915e8a042096)
+
+![Vid_20250529_180401](https://github.com/user-attachments/assets/f78123cf-a299-40b7-b3bb-803a3c75b4a8)
+
+</details>
+
+
 
 
 <!--
@@ -150,7 +194,8 @@ https://github.com/user-attachments/assets/f4fa2ffd-49cb-4aea-b8d0-0e2eb2bdd502
 <details>
 <summary>ultima.sidebar.autohide</summary>
 
-> AUTOHIDE ALL SIDEBARS (NOT VERTICAL TABS)
+>
+- AUTOHIDE ALL SIDEBARS (NOT VERTICAL TABS)
 
 https://github.com/user-attachments/assets/bbd5cd62-b29c-41cd-b1db-ea463abcedc8
 
@@ -160,7 +205,8 @@ https://github.com/user-attachments/assets/bbd5cd62-b29c-41cd-b1db-ea463abcedc8
 <details>
 <summary>ultima.sidebery.autohide</summary>
 
-> AUTOHIDE JUST SIDEBERY, ALL OTHER SIDEBARS REMAIN FULLY EXPANDED
+>
+- AUTOHIDE JUST SIDEBERY, ALL OTHER SIDEBARS REMAIN FULLY EXPANDED
 
 https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 
@@ -170,7 +216,8 @@ https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 <details>
 <summary>ultima.tabs.vertical.hide ➕ ultima.tabs.vertical.hide.in.screencorner ➕ ultima.tabs.vertical.hide.in.screenedge</summary>
 
-> GREAT FOR SIDEBERY ONLY SETUPS, hide vertical tabs completely, or at the bottom screen corner, or within the screen edge
+>
+- GREAT FOR SIDEBERY ONLY SETUPS, hide vertical tabs completely, or at the bottom screen corner, or within the screen edge
 
 https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
 
@@ -184,7 +231,8 @@ https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
 <details>
 <summary>ultima.sidebar.seperator</summary>
 
-> SEPERATES BOTH THE SIDE BAR AND VERTICAL TABS TO OPPOSITE SIDES OF BROWSER
+>
+- SEPERATES BOTH THE SIDE BAR AND VERTICAL TABS TO OPPOSITE SIDES OF BROWSER
 
 https://github.com/user-attachments/assets/537f41b0-f43f-466f-b24c-dc8519c99f46
 </details>
@@ -194,7 +242,8 @@ https://github.com/user-attachments/assets/537f41b0-f43f-466f-b24c-dc8519c99f46
 <details>
 <summary>ultima.xstyle.sidebar.theming</summary>
 
-> MAKES NATIVE SIDEBAR FOLLOW COLOR SCHEME COLORS
+>
+- MAKES NATIVE SIDEBAR FOLLOW COLOR SCHEME COLORS
 
 https://github.com/user-attachments/assets/8e19e8e3-c705-4a07-ae37-b7202dcf79b1
 </details>
@@ -204,7 +253,8 @@ https://github.com/user-attachments/assets/8e19e8e3-c705-4a07-ae37-b7202dcf79b1
 <details>
 <summary>ultima.sidebery.expandon.inactive.windows</summary>
 
-> WHEN USING SIDEBERY AUTOHIDE, IT WILL REMAIN EXPANDED WHEN THE FIREFOX WINDOW IS INACTIVE
+>
+- WHEN USING SIDEBERY AUTOHIDE, IT WILL REMAIN EXPANDED WHEN THE FIREFOX WINDOW IS INACTIVE
 
 https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 </details>
@@ -214,9 +264,21 @@ https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 <details>
 <summary>ultima.sidebery.automatic.theming</summary>
 
-> AUTOMATICALLY APPLY COLORS TO SIDEBERY WITHOUT NEEDING THE SIDEBERY.CSS OR .JSON OR IMPORT
+>
+- AUTOMATICALLY APPLY COLORS TO SIDEBERY WITHOUT NEEDING THE SIDEBERY.CSS OR .JSON OR IMPORT
 wip
 </details>
+
+
+<details>
+<summary>ultima.sidebar.hide.header</summary>
+
+> 
+- HIDES THE NEW (FIREFOX 140) SIDEBAR HEADER
+...
+</details>
+
+
 
 <!--
 -----------------------------------------------------------------------------------------------------------------------
@@ -229,7 +291,8 @@ wip
 <details>
 <summary>ultima.navbar.autohide</summary>
 
-> AUTOHIDE THE NAVIGATION BAR, STAYING VISIBLE WHEN URL BAR IS TRIGGERED
+>
+- AUTOHIDE THE NAVIGATION BAR, STAYING VISIBLE WHEN URL BAR IS TRIGGERED
 
 https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 </details>
@@ -237,7 +300,8 @@ https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 <details>
 <summary>ultima.navbar.hidebuttons</summary>
 
-> to hide all navbar buttons excluding menus that are triggered, or download button when downloading d82e1cc
+>
+- to hide all navbar buttons excluding menus that are triggered, or download button when downloading d82e1cc
 
 ![navbar hide buttons](https://github.com/user-attachments/assets/a6b169c5-a16f-46f3-bbd9-79c9ef654fa0)
 </details>
@@ -258,7 +322,8 @@ https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 <details>
 <summary>ultima.navbar.bookmarks.autohide</summary>
 
-> AUTOHIDE BOOKMARK BAR, WITH COLOR SCHEME MATCHING VISUAL
+>
+- AUTOHIDE BOOKMARK BAR, WITH COLOR SCHEME MATCHING VISUAL
 
 https://github.com/user-attachments/assets/ab5fc9d5-0114-4ba9-8d07-4fbc8b27b541
 
@@ -278,7 +343,8 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 <details>
 <summary>ultima.navbar.bookmarks.fadout</summary>
 
-> BOOKMARKS BAR WILL FADE OUT OF VIEW WHEN NOT INTERACTING
+>
+- BOOKMARKS BAR WILL FADE OUT OF VIEW WHEN NOT INTERACTING
 
 https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
@@ -288,7 +354,8 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 <details>
 <summary>ultima.navbar.windowcontrols</summary>
 
-> Custom window controls such as:
+>
+- Custom window controls such as:
 - ultima.navbar.windowcontrols.carl
 - ultima.navbar.windowcontrols.trafficlights
 - ultima.navbar.windowcontrols.whiteout
@@ -301,7 +368,8 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 <details>
 <summary>ultima.disable.windowcontrols.button</summary>
 
-> HIDE WINDOW CONTROLS (- O X)
+>
+- HIDE WINDOW CONTROLS (- O X)
 
 ![disablewincontrols](https://github.com/user-attachments/assets/d796809a-eaf7-4872-9ff1-9e1a0d734108)
 </details>
@@ -333,7 +401,8 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 <details>
 <summary>ultima.urlbar.centered</summary>
 
-> CENTER URL BAR TEXT. To center the urlbar itself, just use `spacers` on the customize toolbar page.
+>
+- CENTER URL BAR TEXT. To center the urlbar itself, just use `spacers` on the customize toolbar page.
 
 https://github.com/user-attachments/assets/c7c8efde-e693-40f7-bc8a-b6fea94f578b
 
@@ -344,7 +413,8 @@ https://github.com/user-attachments/assets/c7c8efde-e693-40f7-bc8a-b6fea94f578b
 <details>
 <summary>ultima.urlbar.hidebuttons</summary>
 
-> WHEN URL BAR IS NOT HOVERED, BUTTONS WILL HIDE
+>
+- WHEN URL BAR IS NOT HOVERED, BUTTONS WILL HIDE
 
 https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
@@ -364,10 +434,20 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 <details>
 <summary>ultima.urlbar.transparent</summary>
 
-> TRANSPARENT URL BAR
+>
+- TRANSPARENT URL BAR
 
 ![prev](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/6dcf6a31-c5cd-4b34-9885-9cb6022afb02)
 </details>
+
+<details>
+<summary>ultima.urlbar.animate.options</summary>
+
+>
+- just a visual slide of selected options 8cfb8aa
+
+</details>
+
 
 <!--
 -----------------------------------------------------------------------------------------------------------------------
@@ -380,7 +460,8 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 <details>
 <summary>ultima.spacing.compact</summary>
 
-> Removes borders, rounding, shrinks tabs by a tiny percentage
+>
+- Removes borders, rounding, shrinks tabs by a tiny percentage
 
 https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 </details>
@@ -388,7 +469,8 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <details>
 <summary>ultima.spacing.relaxed</summary>
 
-> More "comfy" spacing between browser content, goes well with Side View extensions and Ultra-Wide displays
+>
+- More "comfy" spacing between browser content, goes well with Side View extensions and Ultra-Wide displays
 
 ![Screenshot_20250520_225549](https://github.com/user-attachments/assets/dd41b966-c48e-405d-8378-30d76fc19734)
 </details>
@@ -396,7 +478,8 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <details>
 <summary>ultima.spacing.compact.contextmenu ➕ ultima.spacing.relaxed.contextmenu</summary>
 
-> Spacing of context menu items
+>
+- Spacing of context menu items
 
 ![context menu spacing](https://github.com/user-attachments/assets/87528b41-76a3-45e1-b492-915662df00d1)
 </details>
@@ -406,7 +489,8 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <details>
 <summary>ultima.xstyle.newtab.rounded</summary>
 
-> MAKE ELEMENTS ON THE NEW TAB PAGE MORE ROUND
+>
+- MAKE ELEMENTS ON THE NEW TAB PAGE MORE ROUND
 
 ![new tab rounded elements](https://github.com/user-attachments/assets/ddc4da6f-6975-4f61-a8cd-cf734b7354d0)
 </details>
@@ -416,7 +500,8 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <details>
 <summary>ultima.xstyle.private</summary>
 
-> Private Window Home Page: Strong purple background removed, text removed. Less is more sometimes.
+>
+- Private Window Home Page: Strong purple background removed, text removed. Less is more sometimes.
 
 ![image](https://github.com/user-attachments/assets/aca4afd4-8bdb-47b5-98e9-7bcfddd68a23)
 </details>
@@ -425,7 +510,8 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <details>
 <summary>ultima.theme.color.swap</summary>
 
-> If an add-on theme isn't matching theme colors to well, this will help blend colors
+>
+- If an add-on theme isn't matching theme colors to well, this will help blend colors
 
 [![Unsaved Image 22](https://github.com/user-attachments/assets/f83c03e0-fe51-4f13-a27d-ebea72ed0509)](https://youtu.be/jYbccJ1nXzk)
 </details>
@@ -441,7 +527,8 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <details>
 <summary>user.theme.wallpaper</summary>
 
-> USE ANY COLOR SCHEME WALLPAPER, already found in the source. Try to only have one selected.
+>
+- USE ANY COLOR SCHEME WALLPAPER, already found in the source. Try to only have one selected.
 
 https://github.com/user-attachments/assets/f2d564fb-5382-4696-a219-660c6b96c8ae
 
