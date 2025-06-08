@@ -30,7 +30,7 @@
 <details>
 <summary>Initial Setup</summary>
 
-###### 🛈 First time checklist 🛈
+###### 🛈 A first time checklist 🛈
 - [x] If your Profile Folder does not have a `chrome` folder, create one.
 - [x] If your Profile Folder already has a `chrome` folder, empty it.
 - [x] The theme will automatically enable userChrome stylesheets via user.js
