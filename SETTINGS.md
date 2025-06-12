@@ -1,4 +1,4 @@
-## A list of all `Settings/Preferences`
+# A list of all `Settings/Preferences`
 
 > FF Ultima applies all of its features by filtering through user preferences (example: `ultima.navbar.autohide`) found on the about:config page. This allows You, the User, a bit of freedom in how you use the theme. Combining different preferences can achieve multiple layouts and interesting results. Below is a list of every setting found in the theme. CLICK SETTINGS BELOW FOR VIDEO/PREVIEW.
 
@@ -16,7 +16,7 @@ To access theme settings:
 - [Useful Settings (You may want!)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#useful-settings-you-may-want-to-know-about)
 
 
-## Tab Settings
+# Tab Settings
 
 
 
@@ -189,7 +189,7 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 -----------------------------------------------------------------------------------------------------------------------
 -->
 
-## Sidebar Settings (not Vertical Tabs)
+# Sidebar Settings (not Vertical Tabs)
 
 <details>
 <summary>ultima.sidebar.autohide</summary>
@@ -286,7 +286,7 @@ wip
 -----------------------------------------------------------------------------------------------------------------------
 -->
 
-## Top bar Settings
+# Top bar Settings
 
 <details>
 <summary>ultima.navbar.autohide</summary>
@@ -396,7 +396,7 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 -----------------------------------------------------------------------------------------------------------------------
 -->
 
-## URL bar Settings
+# URL bar Settings
 
 <details>
 <summary>ultima.urlbar.centered</summary>
@@ -407,6 +407,19 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 https://github.com/user-attachments/assets/c7c8efde-e693-40f7-bc8a-b6fea94f578b
 
 </details>
+
+
+
+<details>
+<summary>ultima.urlbar.float</summary>
+
+>
+- URL BAR becomes a floating transition when in use
+
+https://github.com/user-attachments/assets/f0c7744a-f527-4025-b300-191922babacb
+
+</details>
+
 
 
 
@@ -455,7 +468,7 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 -----------------------------------------------------------------------------------------------------------------------
 -->
 
-## Alternative Style Settings
+# Alternative Style Settings
 
 <details>
 <summary>ultima.spacing.compact</summary>
@@ -522,7 +535,7 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 -----------------------------------------------------------------------------------------------------------------------
 -->
 
-## Using Custom Wallpapers
+# Using Custom Wallpapers
 
 <details>
 <summary>user.theme.wallpaper</summary>
@@ -540,7 +553,7 @@ https://github.com/user-attachments/assets/f2d564fb-5382-4696-a219-660c6b96c8ae
 -----------------------------------------------------------------------------------------------------------------------
 -->
 
-## Useful Settings (You may want!)
+# Useful Settings (You may want!)
 
 - `browser.tabs.groups.enabled` to use the new tab grouping feature, categorize, seperate and collapse tabs in groups!
 - `toolkit.tabbox.switchByScrolling` to switch between tabs via scrollwheel
