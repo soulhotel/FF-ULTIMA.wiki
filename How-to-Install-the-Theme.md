@@ -43,7 +43,7 @@
 >
 >
 
-## Installation.
+## Installation
 
 >
 **⬇️ Choose *one* of the installation methods below. ⬇️**
@@ -51,57 +51,75 @@
 <details><summary>The Easy Way</summary>
 
 ###### 🛈 Autoconfig Users should download the Source instead of the release Zip 🛈
+
 1. Download the latest version on the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest).
 2. Copy everything in the ffultima.zip into your `chrome` folder.
 3. For first time installation, you need to apply the `user.js` to firefox to access the theme settings.
 4. In the chrome folder, youll see the `user.js`, move it <ins>out the chrome folder and into the Profile Folder<ins>.
 5. Restart Firefox.
 6. <ins>**Wait** for Firefox to open</ins>, then delete the `user.js` file.
-7. Go to `about:config` and search for `ultima` to see all of your settings. You should also see:
-
-![image](https://github.com/user-attachments/assets/7c3c1fb9-8080-4823-9994-23e6af91498e)
-
-###### 🛈 The user.js only needs to be applied in two scenarios: 🛈
-- It's your first time installing the theme.
-- Or the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) says "user.js required" for new settings/versions of the theme.
-
-###### 🛈 How to [update the theme (wiki)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme) to a new theme version 🛈
 </details>
+
 
 <details><summary>The Hard Way</summary>
 
-###### 🛈 This method involves using Git and the Terminal - allowing easier updates. Harder for the less technical of people. 🛈
-1. Open a terminal in your Profiles `chrome` folder.
-2. Or in the terminal, navigate to your Profiles chrome folder `cd your\profile-folder\chrome`.
-3. In the terminal, git clone the repo to install/update to the latest version:
+>
+This method involves using Git and the Terminal, it's harder for the less technical of people. But truth be told, this is the real "Easy Way".. I made a tool called [gituserChrome](https://github.com/soulhotel/git-userChrome), it fully automates the Installation Process of any userChrome theme, handling user.js, restarts, backing up existing chrome, etc.. By pasting one command (with the source of the theme attached) in terminal, you can fully install and update FF Ultima.
+- To Install FF Ultima - copy/paste the command for your operating system.
+
+###### LINUX ([BASH SCRIPT](https://github.com/soulhotel/git-userChrome)):
 ```
-# WINDOWS
-
-# 1. Navigate to your Firefox Profile Folder
-# 2. Git clone FF-Ultima into a `chrome` folder
-
-cd C:\Users\You\AppData\Roaming\Mozilla\Firefox\Profiles\YourProfileFolder
-git clone https://github.com/soulhotel/FF-ULTIMA.git chrome
+bash <(curl -s https://raw.githubusercontent.com/soulhotel/git-userChrome/main/gituserChrome.sh)
 ```
+
+###### WINDOWS ([POWERSHELL SCRIPT](https://github.com/soulhotel/git-userChrome)):
 ```
-# LINUX
-
-cd ~/.mozilla/firefox/YourProfileFolder
-git clone https://github.com/soulhotel/FF-ULTIMA.git chrome
+powershell -NoProfile -ExecutionPolicy Bypass -Command "iex (irm 'https://raw.githubusercontent.com/soulhotel/git-userChrome/main/gituserChrome.ps1')"
 ```
-5. In your chrome folder you'll have a file named `user.js`.
-6. Move the `user.js` file <ins>OUT of the chrome folder and INTO your Profile Folder.</ins>
-7. Restart Firefox.
-8. **Wait** for Firefox to open, then delete the `user.js` file.
-9. Go to `about:config` and search for `ultima` to see all of your settings. You should also see:
 
-![image](https://github.com/user-attachments/assets/7c3c1fb9-8080-4823-9994-23e6af91498e)
-
-###### 🛈 The user.js only needs to be applied in two scenarios: 🛈
-- It's your first time installing the theme.
-- Or the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) says "user.js required" for new settings/versions of the theme.
-
-###### 🛈 How to [update the theme (wiki)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme) to a new theme version 🛈
+###### MAC ([COPY LINUX](https://github.com/soulhotel/git-userChrome))
+```
+  ,-.       _,---._ __  / \
+ /  )    .-'       `./ /   \
+(  (   ,'            `/    /|         
+ \  `-"             \'\   / |         whats in the box? oh..
+  `.              ,  \ \ /  |         
+   /`.          ,'-`----Y   |         it's linux.
+  (            ;        |   '
+  |  ,-.    ,-'         |  /          because Mac is basically linux..
+  |  | (   |        hjw | /
+  )  |  \  `.___________|/
+  `--'   `--'
+```
 </details>
 
-###### 🛈 Video for [installing FF Ultima](https://www.youtube.com/watch?v=FDYYm-Tt39I&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=3) 2.0 (youtube) 🛈
+## After installation..
+
+<details><summary>Post Installation</summary>
+
+>
+- Go to `about:config` and search for `ultima` to see all of your settings. You should also see:
+![image](https://github.com/user-attachments/assets/7c3c1fb9-8080-4823-9994-23e6af91498e)
+
+- Also important to know that the `user.js` file only needs to be applied in two scenarios:
+    - It's your first time installing the theme.
+    - Or the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) says "user.js required" for new settings/versions of the theme.
+
+- Visit [the Wiki](https://github.com/soulhotel/FF-ULTIMA/wiki) to learn more about what is possible:
+    - Frequently asked questions
+    - All theme settings (previews & explanations)
+    - How to install, [uninstall](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Uninstall-the-Theme), [update](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme)
+    - Sidebery configuration (optional)
+    - Videos, documentation, and a whole lot more..
+---
+
+</details>
+
+###### 🛈 How to [update the theme (wiki)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme) to a new theme version 🛈
+
+###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=FDYYm-Tt39I&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=3) 2.0 the "Easy Way" (youtube) 🛈
+
+###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=yc3xRjVgR8A&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=2&pp=gAQBiAQB) on Windows the "Hard Way" (youtube) 🛈
+
+###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=Cb350ZcjUu0&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=3&pp=gAQBiAQB) on Linux the "Hard Way" (youtube) 🛈
+
