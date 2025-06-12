@@ -352,6 +352,17 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 
 
 <details>
+<summary>ultima.navbar.bookmarks.float</summary>
+
+>
+- Bookmarks bar becomes a detached floatable bar, it can be centered, float left, float right, become compact, tiny width (for just buttons).
+
+wip
+
+</details>
+
+
+<details>
 <summary>ultima.navbar.windowcontrols</summary>
 
 >
