@@ -118,11 +118,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command "iex (irm 'https://raw.gi
 
 </details>
 
+## Links and Videos
+
 ###### 🛈 How to [update the theme (wiki)](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme) to a new theme version 🛈
 
 ###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=FDYYm-Tt39I&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=3) 2.0 the "Easy Way" (youtube) 🛈
 
-###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=yc3xRjVgR8A&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=2&pp=gAQBiAQB) on Windows the "Hard Way" (youtube) 🛈
+###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=yc3xRjVgR8A&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=2&pp=gAQBiAQB) 2.6 on Windows the "Hard Way" (youtube) 🛈
 
-###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=Cb350ZcjUu0&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=3&pp=gAQBiAQB) on Linux the "Hard Way" (youtube) 🛈
+###### 🛈 Video [installing FF Ultima](https://www.youtube.com/watch?v=Cb350ZcjUu0&list=PLTVs0Y4lTV55tEwbkGwlooQinDbge3a6O&index=3&pp=gAQBiAQB) 2.6 on Linux the "Hard Way" (youtube) 🛈
 
