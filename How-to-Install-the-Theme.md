@@ -1,6 +1,7 @@
-- 🛈 Installing is very simple. It involves grabbing the latest/preferred version of FF-Ultima from the Release Page. And putting it inside of your Firefox Profile folder.
+> 🛈 FF Ultima is a userChrome Theme. And userChrome themes work by communicating with a `chrome folder` located in your `Firefox Profile folder`. Think of userChrome as your User Interface for custom theming. This folder typically holds `.css` files with the purpose of customizing elements of the Browser.
 
-- 🛈 FF Ultima is a userChrome Theme. And userChrome themes work by communicating with a `chrome folder` located in your `Firefox Profile folder`. Think of userChrome as your User Interface for custom theming. This folder typically holds `.css` files with the purpose of customizing elements of the Browser.
+Installing FF Ultima is as simple as grabbing the latest version from the Release Page. And putting it inside of your Firefox Profile folder. More on that below, including video demonstrations.
+
 
 >
 >
