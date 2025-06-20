@@ -1,6 +1,6 @@
-> 🛈 FF Ultima is a userChrome Theme. And userChrome themes work by communicating with a `chrome folder` located in your `Firefox Profile folder`. Think of userChrome as your User Interface for custom theming. This folder typically holds `.css` files with the purpose of customizing elements of the Browser.
+> 🛈 FF Ultima is a userChrome Theme. And userChrome themes work by communicating with a `chrome folder` located in your `Firefox Profile folder`. This folder typically holds `.css` files with the purpose of customizing elements of the Browser. So think of the `chrome` folder as your User Interface for managing <ins>everything userChrome</ins>.
 
-Installing FF Ultima is as simple as grabbing the latest version from the Release Page. And putting it inside of your Firefox Profile folder. More on that below, including video demonstrations.
+Installing FF Ultima is as simple as grabbing the latest version from the Release Page. Then putting it into your Firefox Profile chrome folder. More on that below, including video demonstrations.
 
 
 >
@@ -34,7 +34,7 @@ Installing FF Ultima is as simple as grabbing the latest version from the Releas
 ###### 🛈 First time checklist 🛈
 - [x] If your Profile Folder does not have a `chrome` folder, create one.
 - [x] If your Profile Folder already has a `chrome` folder, empty it.
-- [x] The theme will automatically enable userChrome stylesheets via user.js
+- [x] The theme will automatically enable userChrome stylesheets via user.js.
 - [x] Please have Firefox's System-Theme enabled. You can change this later.
 
 <img src="https://github.com/user-attachments/assets/c65972cf-88bf-41da-87d1-5d5a780230ba" width="650" />
