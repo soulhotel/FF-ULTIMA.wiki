@@ -1,7 +1,5 @@
 <ins>Adaptive Tab Color configuration
 
-~~A bit difficult to get this *just right* in a theme with so many options... there are filters for add-on themes being in use and switching between color-schemes, etc. But it's stable, and adjust well to 95% of websites. Video below.~~
-
 As of FF Ultima 2.7, Adaptive Tab Color compatibility relies on Default Firefox appearance.
 
 For best compatibility:
