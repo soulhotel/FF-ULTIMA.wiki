@@ -17,11 +17,11 @@
 
 ![image](https://github.com/user-attachments/assets/1972c8ee-895e-4a35-81f2-628bd4bb86b9)
 
-- If a New Release shows new settings in or "user.js required". You have two options:
-- A. Either apply the new user.js in your Profile Folder. (easy)
-- B. Or add the settings into your about:config page manually. (easy)
-- `A.` 🛈 will reset theme settings to their default value.
-- `A.` 🛈 But you can always edit the settings (true/false) inside the user.js before applying it -- or keep a copy of your own with your personal configuration.
+- If you see `new • 🟢 • Settings` or `user.js required`, you have two options:
+  - A -  apply the new user.js in your Profile Folder. (easy)
+  - B - or add the settings into your about:config page manually. (easy)
+- `A` 🛈 will reset theme settings to their default value.
+- `A` 🛈 But you can always edit the settings (true/false) inside the user.js before applying it -- or keep a copy of your own with your personal configuration.
 
 # How to Update settings (with user.js)
 🛈 This is a quick reminder of how to apply the user.js, from the installation instructions  🛈
@@ -33,10 +33,12 @@
 6. Now you have the new settings.
 7. Don't forget to delete the user.js file ⚠️ or your settings will be reset everytime you open firefox.
 
+> 🛈 If this task seems tedious to you, I highly recommend using the "[Hard Way](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Install-the-Theme#installation)" installation. It does all of this for you including updating theme files, all you have to do is open a terminal and copy/paste one line.
+
 # How to Update settings (manually)
 🛈 To add new settings manually: 🛈
-1. Type `about:config` in your URL bar
-2. Type the new settings from the change-log that you want to add to your theme
+1. Type `about:config` in your URL bar.
+2. Type the new settings from the change-log that you want to add to your theme.
 3. Then press the `+` button to enable them.
 4. You can also disable the setting right away if you don't plan on using it yet.
 
