@@ -1,6 +1,6 @@
 <ins>Adaptive Tab Color configuration
 
-As of FF Ultima 2.7, Adaptive Tab Color compatibility relies on Default Firefox appearance.
+As of FF Ultima 2.7, Adaptive Tab Color compatibility relies solely on Default Firefox appearance.
 
 For best compatibility:
 
