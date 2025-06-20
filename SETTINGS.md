@@ -24,8 +24,9 @@ To access theme settings:
 <summary>tabs vertical or horizontal</summary>
 
 >
-- RIGHT CLICK > VERTICAL TABS (OR..)
-- SIDEBAR SETTINGS > VERTICAL TABS
+- This is not a "setting" but an "action" that most users may find helpful.
+- Right click any toolbar -> `Turn on/off Vertical Tabs`
+- Open the `Settings Sidebar` -> `Turn on/off Vertical Tabs`
 
 https://github.com/user-attachments/assets/ba5f1e26-4ca9-4cdc-882f-b937c7ab660c
 
@@ -37,7 +38,9 @@ https://github.com/user-attachments/assets/ba5f1e26-4ca9-4cdc-882f-b937c7ab660c
 <summary>autohide vertical tabs</summary>
 
 >
-- SIDEBAR SETTINGS > EXPAND ON HOVER
+- This is not a "setting" but an "action" that most users may find helpful.
+- Open the `Settings Sidebar` -> Turn on `Expand sidebar on hover`
+- By default Firefox turns this off whenever you go horizontal.
 
 https://github.com/user-attachments/assets/fb36e5e9-50b7-4c1d-9536-3ce43f72c65a
 
@@ -62,7 +65,8 @@ https://github.com/user-attachments/assets/12a4cf26-a686-4a54-9fd2-216fafa132ac
 <summary>ultima.spacing.compact.tabs</summary>
 
 >
-- REDUCED THE SPACING BETWEEN TABS, SO YOU CAN SEE MORE TABS AT ONCE
+- On by default.
+- This reduces the spacing between vertical tabs, you can see more tabs on your screen at once.
 
 https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
@@ -75,7 +79,7 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 <summary>ultima.disable.alltabs.button</summary>
 
 >
-- HIDE THE ALL TABS BUTTON
+- This hides the `all tabs` button that is always on the Navigation Bar.
 
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
 </details>
