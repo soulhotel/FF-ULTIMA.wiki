@@ -1,31 +1,32 @@
+> NOTE: While this feature is fully supported. The final look, for `user.theme.transparent`, is still a wip. Transparency has many factors, like the context menu which requires additional support via the Operating System. Or the vertical tabs sidebar, which cannot be fully blurred from what I can tell... If you have any experience working with transparent windows, chrome/theme/color-schemes/transparent/ffu-colorscheme.css is the centralized source for the theme.
+
 ### <ins>Support for Mica or Blurred Windows
 
-FF Ultima supports Mica or Blurred Windows (Meaning all Operating Systems) through the use of the [Transparent Color Scheme](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/transparent/readme.md): `user.theme.transparent`.
+FF Ultima supports Mica or Blurred Windows (All Operating Systems) through the use of the [Transparent Color Scheme](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/transparent/readme.md) (user.theme.transparent)
 
-This color scheme simple makes the browser window transparent, and makes sure all other elements of the browser blend in perfectly with whatever External method you might use to alter the Firefox Window.
+This color scheme simply makes the browser window transparent, and makes sure everything else blends in perfectly with whatever External method you use to enable Blur.
 
-> Note: `user.theme.transparent` will not activate if you have other `user.theme's` enabled.
+> Note: `user.theme.transparent` will not activate if you have other `user.themes` enabled.
 
 ### <ins>Setting up Mica for Windows
 
-Never used Mica, TODO later in VM.
+1.
 
 ### <ins>Setting up Blur for KDE (gtk)
 
-1. Default blur
-2. Or [kwin-effects-forceblur](https://github.com/taj-ny/kwin-effects-forceblur) (recommended)
+1. Blur Desktop Effect (default)
+   - In `Desktop Effects` - Enable `✓ Background Contrast` - Enable  `✓ Blur`. 
+   - In `Blur Settings ⚙️` - Keep Blur strength high - Keep Noise strength low.
 
-1. In `Desktop Effects`, enable `Blur`, enable `Background Contrast`.
-   - All Setting above 50% should automatically show results.
-2. In `Desktop Effects`, enable `Better Blur`, enable `Background Contrast`.
-   - Default settings should automatically show results. Any other settings depend on your own preference.
-
-![image](https://github.com/user-attachments/assets/9dd6f0f5-6c22-4111-8c1f-2c0297ab56d3)
+2. Or [kwin-effects-forceblur](https://github.com/taj-ny/kwin-effects-forceblur) (recommended) 
+   - In `Desktop Effects` - Enable `✓ Background Contrast` - Enable `✓ Better Blur`.
+   - In `Better Blur Settings ⚙️` - Keep Blur strength high, Keep Noise strength low.
+   - In `Better Blur Settings ⚙️` - In `Force Blur` - Enable `✓ Blur menus`.
+   - Any other settings are up to your own preference.
 
 ### <ins>Setting up Blur for Mac
 
-1. Default blur
-2. Or [kwin-effects-forceblur](https://github.com/taj-ny/kwin-effects-forceblur) (recommended)
+1. 
 
 ### <ins>Setting up Blur for Gnome (gtk)
 
