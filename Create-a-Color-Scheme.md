@@ -1,5 +1,6 @@
 
-###### *A Detailed Guide for creating Color Schemes in FF Ultima 3.0+. (With pictures & video)*
+###### A Detailed Guide for creating Color Schemes in FF Ultima 3.0+ ℹ️ Open Image if for full size previews!
+
 
 # Color Scheme Overview
 Color Schemes are centralized to 3 files.
