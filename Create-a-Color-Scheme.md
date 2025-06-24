@@ -36,8 +36,8 @@ If you haven't already, open the `chrome/theme/color-schemes` folder. And open `
     - I highly recommend using `find & replace` (ctrl+f) to replace "YourName" all at once.
 > You should also add your color scheme into the list in user.js, but you can just do that on the about:config page.
 
-<img src="https://github.com/user-attachments/assets/5d3e06e9-22aa-4179-b76e-3669289dafdd" width="45%" />
-<img src="https://github.com/user-attachments/assets/dc55ab76-727a-499d-85ad-d5022f94b2ea" width="45%" />
+<img src="https://github.com/user-attachments/assets/5d3e06e9-22aa-4179-b76e-3669289dafdd" width="48%" />
+<img src="https://github.com/user-attachments/assets/dc55ab76-727a-499d-85ad-d5022f94b2ea" width="48%" />
 
 
 # Creating the Color Scheme (Part 1)
@@ -63,8 +63,8 @@ All that's left is to setup the colors. The best way to do that is live, inside 
 - Only your colorscheme should be on. Turn other colorschemes off.
 - If you followed my recommendation in `Part 1`, your Browser should now be red.
 
-<img src="https://github.com/user-attachments/assets/7dc5346f-7093-4433-9911-d23a33af1c26" width="45%" />
-<img src="https://github.com/user-attachments/assets/51eb4629-5055-4f20-a0ea-8cfcab30c715" width="45%" />
+<img src="https://github.com/user-attachments/assets/7dc5346f-7093-4433-9911-d23a33af1c26" width="48%" />
+<img src="https://github.com/user-attachments/assets/51eb4629-5055-4f20-a0ea-8cfcab30c715" width="48%" />
 
 >
 - Open the browser toolbox (live debugger) with `ctrl+shift+alt+I`
@@ -72,8 +72,8 @@ All that's left is to setup the colors. The best way to do that is live, inside 
 - In `Style Editor`, Use the search bar to find your `ffu-colorscheme.css` file.
 - The colorscheme files are alphabetical order. "YourName" should be at the top of your file.
 
-<img src="https://github.com/user-attachments/assets/fefd2eda-3b28-4b0f-acc2-8fb22fbf0e53" width="45%" />
-<img src="https://github.com/user-attachments/assets/0070b8d2-9b3d-4dad-bc8a-06b93fc430c2" width="45%" />
+<img src="https://github.com/user-attachments/assets/fefd2eda-3b28-4b0f-acc2-8fb22fbf0e53" width="48%" />
+<img src="https://github.com/user-attachments/assets/0070b8d2-9b3d-4dad-bc8a-06b93fc430c2" width="48%" />
 
 >
 - Now edit the colors. You'll see the Browser Colors changing with every edit you make.
