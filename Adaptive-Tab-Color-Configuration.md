@@ -1,8 +1,6 @@
 ## Adaptive Tab Color configuration
 
-As of FF Ultima 2.7, Adaptive Tab Color compatibility relies solely on Default Firefox appearance.
-
-> Returning Users: The logic is the same but is handled automatically. The setting `user.theme.adaptive` is no longer needed and can be removed.
+> Returning Users: As of FF Ultima 3.0, Adaptive Tab Color compatibility relies solely on Default Firefox appearance. The logic is the same but is handled automatically. The setting `user.theme.adaptive` is no longer needed and can be removed.
 
 For best compatibility:
 
