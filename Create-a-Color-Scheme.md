@@ -66,6 +66,7 @@ All that's left is to setup the colors. The best way to do that is live, inside 
 <img src="https://github.com/user-attachments/assets/7dc5346f-7093-4433-9911-d23a33af1c26" width="45%" />
 <img src="https://github.com/user-attachments/assets/51eb4629-5055-4f20-a0ea-8cfcab30c715" width="45%" />
 
+>
 - Open the browser toolbox (live debugger) with `ctrl+shift+alt+I`
 - By default, you will be on the `Inspector` Tab. Go to the `Style Editor` tab.
 - In `Style Editor`, Use the search bar to find your `ffu-colorscheme.css` file.
@@ -74,15 +75,17 @@ All that's left is to setup the colors. The best way to do that is live, inside 
 <img src="https://github.com/user-attachments/assets/fefd2eda-3b28-4b0f-acc2-8fb22fbf0e53" width="45%" />
 <img src="https://github.com/user-attachments/assets/0070b8d2-9b3d-4dad-bc8a-06b93fc430c2" width="45%" />
 
+>
 - Now edit the colors. You'll see the Browser Colors changing with every edit you make.
+
+![11 fix it and ship it ](https://github.com/user-attachments/assets/f15cbb57-1505-4141-b903-e7b7002583c0)
+
 - Like I said in `Part 1`: *"these lines are all you need to create a color scheme.."*
     - `Line 17 to 43 •` all the colors for dark mode.
     - `Line 48 to 74 •` all the colors for light mode.
-- You can save your changes straight to the file too. Press `ctrl+s` or click <ins>save</ins> next to the file name.
+- You can save your changes straight to the file. Press `ctrl+s` or click <ins>save</ins> next to the file name.
+- You can also peek at the other `ffu-colorscheme` themes in the file list for inspiration.
 - You can undo & redo mistakes with `ctrl+z` & `ctrl+y`.
-- You can also peek at the other `ffu-colorscheme` files in the file list for inspiration.
-
-![11 fix it and ship it ](https://github.com/user-attachments/assets/f15cbb57-1505-4141-b903-e7b7002583c0)
 
 # Fine-tuning Appearances (optional)
 
