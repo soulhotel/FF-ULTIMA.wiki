@@ -1,10 +1,8 @@
 
-*A Detailed Guide for creating Color Schemes in FF Ultima. (with pictures & video)*
+###### *A Detailed Guide for creating Color Schemes in FF Ultima 3.0+. (With pictures & video)*
 
-## Color Scheme Overview
-
+# Color Scheme Overview
 Color Schemes are centralized to 3 files.
-
 1. `ffu-internal-appearance.css •` controls the default look of FF Ultima.
     - This controls the default ff ultima look, even when not using a color scheme.
     - Colorschemes override the colors in this file to create themes.
@@ -18,49 +16,30 @@ Color Schemes are centralized to 3 files.
     - & wallpapers
 4. So `ffu-colorscheme.css` makes a color scheme & `apply-cs.css` applies it everywhere.
 
-## Let's create a Color Scheme
+# Let's create a Color Scheme
+The entire process for creating a theme is this:
+1. Come up with a name, for this example let's do: `soho`
+2. Add the theme name into `apply-cs.css`
+3. <ins>**Copy**</ins> one of the existing colorschemes so that you can turn it into `soho`
+4. Then edit the colors
+> You can name the theme anything, even your own name
 
-The entire process for creating a theme:
-- Come up with a name, for this example let's do: `soho`
-- Add the theme name into `apply-cs.css`
-- And <ins>**copy**</ins> one of the existing colorschemes so that you can turn it into `soho`
-- Then edit the colors.
-
-> You can name the theme anything, even your own name.
-
-
-![1 go to chrome theme apply-cs]()
-
-![2 add your theme to the list](https://github.com/user-attachments/assets/dc55ab76-727a-499d-85ad-d5022f94b2ea)
-
-![3 Make a copy of a color scheme](https://github.com/user-attachments/assets/79c5383b-4f06-469c-8de0-26c0432372e4)
-
-
-
-<img src="https://github.com/user-attachments/assets/5d3e06e9-22aa-4179-b76e-3669289dafdd" width="30%" />
-<img src="" width="30%" />
-<img src="" width="30%" />
-<img src="" width="30%" />
-<img src="" width="30%" />
-<img src="" width="30%" />
-<img src="" width="30%" />
-<img src="" width="30%" />
-
-
-## Enabling your Color Scheme
-
+# Enabling your Color Scheme
 If you haven't already, open the `chrome/theme/color-schemes` folder. And open `apply-cs.css` in any text editor.
-- `apply-cs.css •` has 3 list, these list make the theme available to:
+- `apply-cs.css` has 3 list, these list make the theme available to:
     - the browser
     - extensions & websites
     - & wallpapers
     - replace "YourName" with the name of your theme. (there are 5 YourName's)
     - replace "YourWallpaper" with your own wallpaper, or reuse an existing one.
     - I highly recommend using `find & replace` (ctrl+f) to replace "YourName" all at once.
-
 > You should also add your color scheme into the list in user.js, but you can just do that on the about:config page.
 
-## Creating the Color Scheme (Part 1)
+<img src="https://github.com/user-attachments/assets/5d3e06e9-22aa-4179-b76e-3669289dafdd" width="40%" />
+<img src="https://github.com/user-attachments/assets/dc55ab76-727a-499d-85ad-d5022f94b2ea" width="40%" />
+
+
+# Creating the Color Scheme (Part 1)
 
 In `chrome/theme/color-schemes`, <ins>**copy**</ins> one of the color schemes that you want to use as a foundation. I recommend `default` if you want more control. And `catppuccin` if you only want to setup colors. For this example, I'm going to assume you are working with `default`. All files follow the same format.
 
@@ -70,17 +49,14 @@ In `chrome/theme/color-schemes`, <ins>**copy**</ins> one of the color schemes th
     - `Line 4 •` File Desc: `soho` color scheme.
     - `Line 17 to 43 •` all the colors for dark mode.
     - `Line 48 to 74 •` all the colors for light mode.
-- You can honestly edit all the colors here and be finish. But it doesn't make sense to do this blind. So let me show you how to create a color scheme live in Firefox.
-- Actually Wait! I recommend doing this before we continue:
-    - On Line 17, edit `--uc-browser-color` right now. Replace the color with `red`. You'll see why later.
+- You can honestly edit all the colors here and be finish. But it doesn't make sense to do this blind. So let me show you how to create a color scheme live in Firefox. But I recommend doing this before we continue: On Line 17, edit `--uc-browser-color` right now. Replace the color with `red`. You'll see why later.
 
-```
---uc-browser-color: red;
-```
+<img src="https://github.com/user-attachments/assets/79c5383b-4f06-469c-8de0-26c0432372e4" width="30%" />
+<img src="https://github.com/user-attachments/assets/bdf175d4-fb32-4963-bf29-f7fa45002132" width="30%" />
+<img src="https://github.com/user-attachments/assets/f46acee3-e197-490b-8a06-651007b77dfd" width="30%" />
 
 
-## Creating the Color Scheme (Part 2)
-
+# Creating the Color Scheme (Part 2)
 The best way to create a color scheme is live, inside of Firefox. You've already enabled the theme, all the files are setup. Now all we have to do is change the colors & see the results. To do this we are going to use Firefox's built-in Browser Toolbox.
 
 Note: If you are reading this on Firefox, userChrome won't recognize the new files until you restart the Firefox Browser.
@@ -104,7 +80,7 @@ Note: If you are reading this on Firefox, userChrome won't recognize the new fil
 - You can undo & redo mistakes with `ctrl+z` & `ctrl+y`.
 - You can also peek at the other `ffu-colorscheme` files in the file list for inspiration.
 
-## Fine-tuning Appearances (optional)
+# Fine-tuning Appearances (optional)
 
 - Beyond line 78, of the color scheme file.. You'll see how the color scheme overrides existing firefox variables to setup all of the colors.
 - You can make the browser as ugly, or as pretty, as you want it to be.
@@ -113,7 +89,7 @@ Note: If you are reading this on Firefox, userChrome won't recognize the new fil
 - Most color schemes keep the same Custom Icons. You don't have to.
 - You can even delete everything under line 78 & let FF Ultima handle the rest.
 
-## Finalizing your Color Scheme.
+# Finalizing your Color Scheme.
 
 Now that you have your Shiny New Theme, you can switch between your theme & others, anytime, in about:config.
 
