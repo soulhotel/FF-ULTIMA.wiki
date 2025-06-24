@@ -1,5 +1,5 @@
 
-###### A Detailed Guide for creating Color Schemes in FF Ultima 3.0+ ℹ️ Open Image if for full size previews!
+A Detailed Guide for creating Color Schemes in FF Ultima 3.0+ ℹ️ Open Image if for full size previews!
 
 
 # Color Scheme Overview
