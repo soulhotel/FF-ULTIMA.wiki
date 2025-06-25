@@ -242,18 +242,6 @@ https://github.com/user-attachments/assets/537f41b0-f43f-466f-b24c-dc8519c99f46
 </details>
 
 
-
-<details>
-<summary>ultima.xstyle.sidebar.theming</summary>
-
->
-- MAKES NATIVE SIDEBAR FOLLOW COLOR SCHEME COLORS
-
-https://github.com/user-attachments/assets/8e19e8e3-c705-4a07-ae37-b7202dcf79b1
-</details>
-
-
-
 <details>
 <summary>ultima.sidebery.expandon.inactive.windows</summary>
 
@@ -266,10 +254,10 @@ https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 
 
 <details>
-<summary>ultima.sidebery.automatic.theming</summary>
+<summary>user.theme.xtension.sidebery</summary>
 
 >
-- AUTOMATICALLY APPLY COLORS TO SIDEBERY WITHOUT NEEDING THE SIDEBERY.CSS OR .JSON OR IMPORT
+- Sidebery will automatically be themed based on Color Scheme
 wip
 </details>
 
@@ -508,6 +496,7 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 >
 - Spacing of context menu items
+- Mac OS needs to use firefoxes gtk context menu `widget.macos.native-context-menus`
 
 ![context menu spacing](https://github.com/user-attachments/assets/87528b41-76a3-45e1-b492-915662df00d1)
 </details>
