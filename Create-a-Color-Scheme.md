@@ -34,7 +34,6 @@ If you haven't already, open the `chrome/theme/color-schemes` folder. And open `
     - replace "YourName" with the name of your theme. (there are 5 YourName's)
     - replace "YourWallpaper" with your a wallpaper if you want to.
     - I highly recommend using `find & replace` (ctrl+f) to replace "YourName" all at once.
-> You should also add your color scheme into the list in user.js, but you can just do that on the about:config page.
 
 <img src="https://github.com/user-attachments/assets/5d3e06e9-22aa-4179-b76e-3669289dafdd" width="48%" />
 <img src="https://github.com/user-attachments/assets/dc55ab76-727a-499d-85ad-d5022f94b2ea" width="48%" />
