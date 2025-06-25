@@ -1,4 +1,4 @@
-> NOTE: While this feature is fully supported. The final look, for `user.theme.transparent`, is still a wip. Transparency has many factors, like the context menu which requires additional support via the Operating System. Or the vertical tabs sidebar, which cannot be fully blurred from what I can tell... If you have any experience working with transparent windows, everything is handled via chrome/theme/color-schemes/transparent/ffu-colorscheme.css.
+> NOTE: While this feature is fully supported. The final look, for `user.theme.transparent`, is still a wip. Transparency has many factors, like the context menu which requires additional support via the Operating System. Or the vertical tabs sidebar, which cannot be fully blurred from what I can tell... If you have any experience working with transparent windows pitch your ideas and let's make it as perfect as it can be. Everything is handled via chrome/theme/color-schemes/transparent/ffu-colorscheme.css.
 
 ### <ins>Support for Mica or Blurred Windows
 
@@ -10,7 +10,7 @@ This color scheme simply makes the browser window transparent, and makes sure ev
 
 ### <ins>Setting up Mica for Windows
 
-1.
+1. I need testers. Mica for Windows doesn't work in VM.
 
 ### <ins>Setting up Blur for KDE (gtk)
 
@@ -26,7 +26,7 @@ This color scheme simply makes the browser window transparent, and makes sure ev
 
 ### <ins>Setting up Blur for Mac
 
-1. 
+1. I need testers.
 
 ### <ins>Setting up Blur for Gnome (gtk)
 
