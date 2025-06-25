@@ -1,4 +1,4 @@
-> NOTE: While this feature is fully supported. The final look, for `user.theme.transparent`, is still a wip. Transparency has many factors, like the context menu which requires additional support via the Operating System. Or the vertical tabs sidebar, which cannot be fully blurred from what I can tell... If you have any experience working with transparent windows, chrome/theme/color-schemes/transparent/ffu-colorscheme.css is the centralized source for the theme.
+> NOTE: While this feature is fully supported. The final look, for `user.theme.transparent`, is still a wip. Transparency has many factors, like the context menu which requires additional support via the Operating System. Or the vertical tabs sidebar, which cannot be fully blurred from what I can tell... If you have any experience working with transparent windows, everything is handled via chrome/theme/color-schemes/transparent/ffu-colorscheme.css.
 
 ### <ins>Support for Mica or Blurred Windows
 
