@@ -96,9 +96,10 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
 https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
 
-old style:
+# Important:
+- For stability, `ultima.tabs.vertical.hide` is reliant on ExpandonHover being `ON`. This allows a consistent experience accross the browser, whether in private browsing, or a different OS.
 
-https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
+#### Expand ON <img src="https://github.com/user-attachments/assets/35c9c53f-2c6c-40c9-942a-cc5649473213" width="40%" /> Expand OFF <img src="https://github.com/user-attachments/assets/10e2d461-98ee-47dd-a8ae-0280d0fb4fb4" width="40%" />
 </details>
 
 
@@ -221,13 +222,15 @@ https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 <summary>ultima.tabs.vertical.hide ➕ ultima.tabs.vertical.hide.in.screencorner ➕ ultima.tabs.vertical.hide.in.screenedge</summary>
 
 >
-- GREAT FOR SIDEBERY ONLY SETUPS, hide vertical tabs completely, or at the bottom screen corner, or within the screen edge
+- Great for SIDEBERY ONLY setups. Hide vertical tabs completely, or at the bottom screen corner, or within the screen edge.
 
 https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
 
-old style:
+# Important:
+- For stability, `ultima.tabs.vertical.hide` is reliant on ExpandonHover being `ON`. This allows a consistent experience accross the browser, whether in private browsing, or a different OS.
 
-https://github.com/user-attachments/assets/88ddf9a5-06ee-40f1-801d-86ebdbbf59c9
+#### Expand ON <img src="https://github.com/user-attachments/assets/35c9c53f-2c6c-40c9-942a-cc5649473213" width="40%" /> Expand OFF <img src="https://github.com/user-attachments/assets/10e2d461-98ee-47dd-a8ae-0280d0fb4fb4" width="40%" />
+
 </details>
 
 
