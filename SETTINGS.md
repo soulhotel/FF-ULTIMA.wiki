@@ -231,7 +231,7 @@ https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
 # Important:
 - For stability, `ultima.tabs.vertical.hide` is reliant on ExpandonHover being `ON`. This allows a consistent experience accross the browser, whether in private browsing, or a different OS.
 
-#### Expand ON <img src="https://github.com/user-attachments/assets/35c9c53f-2c6c-40c9-942a-cc5649473213" width="40%" /> Expand OFF <img src="https://github.com/user-attachments/assets/10e2d461-98ee-47dd-a8ae-0280d0fb4fb4" width="40%" />
+#### Expand ON <img src="https://github.com/user-attachments/assets/35c9c53f-2c6c-40c9-942a-cc5649473213" width="30%" /> Expand OFF <img src="https://github.com/user-attachments/assets/10e2d461-98ee-47dd-a8ae-0280d0fb4fb4" width="30%" />
 
 </details>
 
