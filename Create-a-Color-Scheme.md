@@ -11,6 +11,7 @@ Color Schemes are centralized to 3 files.
 2. `ffu-colorscheme.css •` controls how a color scheme will look.
     - each color scheme can be found in chrome/theme/color-schemes/example/`ffu-colorscheme.css`
     - the colorscheme file basically overwrites the color of the browser using color variables.
+    - the colorscheme files can do lots more too, like using its own icons, borders, etc.
 3. `apply-cs.css •` takes all the colors from the the colorscheme file and makes them available to:
     - the browser
     - extensions & all websites
