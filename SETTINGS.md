@@ -223,6 +223,8 @@ https://github.com/user-attachments/assets/951ce0d7-4d21-4f72-92c3-b6b6667354c4
 
 >
 - Great for SIDEBERY ONLY setups. Hide vertical tabs completely, or at the bottom screen corner, or within the screen edge.
+- This allows the Sidebar to also overlay browser content instead of pushing it to the side.
+- For this to work, please have expandOnHover on as well.
 
 https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
 
