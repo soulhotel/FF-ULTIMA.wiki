@@ -263,7 +263,7 @@ https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 
 >
 - Sidebery will automatically be themed based on Color Scheme
-wip
+
 </details>
 
 
@@ -271,7 +271,7 @@ wip
 <summary>ultima.sidebar.hide.header</summary>
 
 > 
-- HIDES THE NEW (FIREFOX 140) SIDEBAR HEADER
+- Hides the new (firefox 140) sidebar header
 ...
 </details>
 
@@ -289,7 +289,8 @@ wip
 <summary>ultima.navbar.autohide</summary>
 
 >
-- AUTOHIDE THE NAVIGATION BAR, STAYING VISIBLE WHEN URL BAR IS TRIGGERED
+- Autohide the navigation bar
+- It remains visible when the url bar is focused, or interior element menupopups are focused
 
 https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 </details>
@@ -298,7 +299,8 @@ https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 <summary>ultima.navbar.hidebuttons</summary>
 
 >
-- to hide all navbar buttons excluding menus that are triggered, or download button when downloading d82e1cc
+- Hide the buttons on the navigation bar when not hovered
+- When panels like the menu, extensions, or downloads are triggered/focused/downloading those specific buttons will remain visible until not focused d82e1cc
 
 ![navbar hide buttons](https://github.com/user-attachments/assets/a6b169c5-a16f-46f3-bbd9-79c9ef654fa0)
 </details>
@@ -502,6 +504,7 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 >
 - Spacing of context menu items
 - Mac OS needs to use firefoxes gtk context menu `widget.macos.native-context-menus`
+- Mac OS Users *should* use the gtk context menu, because it matches FF Ultimas theme.
 
 ![context menu spacing](https://github.com/user-attachments/assets/87528b41-76a3-45e1-b492-915662df00d1)
 </details>
