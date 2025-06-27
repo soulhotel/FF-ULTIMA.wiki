@@ -21,7 +21,7 @@ Most of the time. When a new version of the theme releases, the [Release Page](h
 - :accessibility: Reading the [release page](https://github.com/soulhotel/FF-CSS-ULTIMA/releases/latest) is recommended (maybe even mandatory).
 - It's organized in a way that only tells you what you need to know.
 - What's new, whats old, whats been fixed, new settings, user.js required or not.
-- If you see `new • 🟢 • Settings` or `user.js required`, you have two options:
+- If you see `new • 🟢 • Settings` or `user.js recommended`, you have two options:
   - A -  apply the new user.js in your Profile Folder. (easy)
   - B - or add the settings into your about:config page manually. (easy)
 - `A` 🛈 will reset theme settings to their default value.
