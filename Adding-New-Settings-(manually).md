@@ -23,6 +23,6 @@ Most of the time. When a new version of the theme releases, the [Release Page](h
 - What's new, whats old, whats been fixed, new settings, user.js required or not.
 - If you see `new • 🟢 • Settings` or `user.js recommended`, you have two options:
   - A -  apply the new user.js in your Profile Folder. (easy)
-  - B - or add the settings into your about:config page manually. (easy)
+  - B - or add the settings into your about:config page manually. (easier)
 - `A` 🛈 will reset theme settings to their default value.
 - `A` 🛈 But you can always edit the settings (true/false) inside the user.js before applying it -- or keep a copy of your own with your personal configuration.
