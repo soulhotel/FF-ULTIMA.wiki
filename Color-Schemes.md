@@ -2,8 +2,8 @@
 
 > Color Schemes are enabled through the about:config page. Type `user.theme` to see/use them in real-time.
 
-- Full Moon (Default Dark)
-- Dusky (Default Light)
+- [Full Moon](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/default) (Default Dark)
+- [Dusky](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/default) (Default Light)
 - [Catppuccin](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/catppuccin/readme.md)
 - [Catppuccin Mocha](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/catppuccin-mocha/readme.md) by [Draff](https://github.com/ItsLogic)
 - [Gruvbox](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/gruvbox/readme.md)
