@@ -2,15 +2,19 @@
 
 ### <ins>Support for Mica or Blurred Windows
 
-FF Ultima supports Mica or Blurred Windows (All Operating Systems) through the use of the [Transparent Color Scheme](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/transparent/readme.md) (user.theme.transparent)
-
-This color scheme simply makes the browser window transparent, and makes sure everything else blends in perfectly with whatever External method you use to enable Blur.
+FF Ultima supports Mica or Blurred Windows (All Operating Systems) through the use of the [Transparent Color Scheme](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/transparent/readme.md) (user.theme.transparent). This color scheme simply makes the browser window transparent, and makes sure everything else blends in perfectly with whatever External method you use to enable Blur.
 
 > Note: `user.theme.transparent` will not activate if you have other `user.themes` enabled.
 
 ### <ins>Setting up Mica for Windows
 
-1. I need testers. Mica for Windows doesn't work in VM.
+1. Firefox about:config
+   - In `About:config` - `user.theme.transparent` & `browser.tabs.browser.tabs.allow_transparent_browser`.
+   - The theme's user.js already handles every other necessary setting.
+
+2. Mica4Everyone
+   - Ensure your firefox browser is not blacklisted.
+   - I believe no other setup is required here.
 
 ### <ins>Setting up Blur for KDE (gtk)
 
@@ -33,5 +37,5 @@ This color scheme simply makes the browser window transparent, and makes sure ev
 1. Blur My Shell seems to be the only option for Gnome.
    - In Settings, in Applications, enable `Dynamic Blur`,
    - Keep `Focused window opacity` set to `full` for visibility.
-   - Ensure you have Firefox is not blacklisted (is whitelisted).
+   - Ensure Firefox is not blacklisted (is whitelisted).
    - You may have to restart Gnome Shell to see results: `Alt+F2`, type `r`.
