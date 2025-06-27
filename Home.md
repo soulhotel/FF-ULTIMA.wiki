@@ -26,7 +26,7 @@
   - The ability to toggle almost all of the settings and styles on or off, one New Tab away.
   - Vertical Tabs optimization for browsing large amounts of tabs while using little screen real estate.
   - Downsizing the clutter shown with default Firefox (extension panel, url bar, compact spacing).
-  - The ability to autohide/show sidebars, verttab bars, navbars, etc. More screen space, while keeping them fully accessible.
+  - The ability to autohide/show sidebars, verttab bars, navbars, etc. More screen space, for the things you actually want to see. while still keeping everything else fully accessible.
   - The use of cursors and shadows applied to certain elements for visual clarity.
   - Multi-width adjustments within the navbar for portrait displays or small width Windows.
   - OS support for all.
@@ -36,12 +36,14 @@
   - A simple touch like rounded corners, which can be disabled.
   - Or soft color palettes, less lines, less borders.
   - Custom made icons that enhance and blend in.
+  - Being easy on the eyes is important.
 
 - Color-Schemes.
-  - It's not often that a CSS Theme gives the user more than one color-scheme for the browser. Users of FF Ultima can switch between a default dark mode or light mode just by changing their Computers color mode to dark or light.
+  - It's not often that a CSS Theme gives the user more than one color-scheme for the browser. Users of FF Ultima can switch between a default dark mode or light mode just by changing their Computer to dark/light.
   - If that isn't enough, Users can switch between color-schemes like Midnight, Catppuccin, Gruvbox, and more without visiting the add-on store.
+  - If that isn't enough, Every color scheme has a dark & light version.
   - If that isn't enough, Users can go to the add-on store and use their favorite Themes with FF Ultima.
-  - If that isn't enough, Users can create their own color-schemes and integrate them right into the FF Ultima settings.
+  - And If that isn't enough, Users can create their own color-schemes and integrate them right into the FF Ultima settings.
 
 ---
 
@@ -62,7 +64,7 @@ Freedom of choice. While many CSS themes can go far and beyond, a lot of the tim
 
 Using the user.js approach, by query of preferences in the about:config page, makes it a lot easier for you and any other person to quickly switch between different layouts or toggle one style on/off. While the alternative would be you having to close Firefox, edit theme files manually, maybe swap one file for another, *every time* you want to change how something looks.
 
-User.js makes the Creation & Use of different layouts much easier to manage. Where `navbar.autohide` wont interfere with `bookmark.autohide`, and `sidebar.autohide` wont interfere with `tabs.vertical.hide`. And if you don't want to see window controls right now? Turn `ultima.disable.windowcontrols.button` `on` and keep browsing.
+User.js makes the Creation & Use of different layouts much easier to manage. Where `navbar.autohide` wont interfere with `bookmark.autohide`, and `sidebar.autohide` wont interfere with `tabs.vertical.hide`. And if you just don't want to see window controls right now... Turn `ultima.disable.windowcontrols.button` `on` and keep browsing.
 
 For those who want to create Firefox themes, its helpful for organizing the functionality of certain preferences like sidebery.autohide all in one place. A lot of FF Ultima's settings can be easily copied into your own themes without the moz preference query.
 
