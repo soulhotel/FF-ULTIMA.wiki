@@ -8,9 +8,9 @@ For best compatibility:
 
 ![atcpreferences](https://github.com/user-attachments/assets/11166c64-0ecc-4e7a-a9fd-c3b7dca0a474)
 
-2. Use this extension configuration (can change later)
+2. Use this extension configuration (You can try changing it later)
 
-![image](https://github.com/user-attachments/assets/57084eed-1c4e-47dc-922c-aa809e273bb6)
+<img src="https://github.com/user-attachments/assets/b8f8ec41-3dd7-4654-9d0c-a054ff0a9a41" height="600" >
 
 3. Enjoy
 
