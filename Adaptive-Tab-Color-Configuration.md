@@ -4,11 +4,11 @@
 
 For best compatibility:
 
-1. Disable all `user.themes`
+1. You don't necessarily need to, but, disable all `user.themes`
 
 ![atcpreferences](https://github.com/user-attachments/assets/11166c64-0ecc-4e7a-a9fd-c3b7dca0a474)
 
-2. Use this extension configuration (You can try changing it later)
+2. Use this extension configuration (You can changing it later)
 
 <img src="https://github.com/user-attachments/assets/b8f8ec41-3dd7-4654-9d0c-a054ff0a9a41" height="600" >
 
