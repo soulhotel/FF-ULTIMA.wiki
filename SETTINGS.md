@@ -14,7 +14,9 @@ To access theme settings:
 - [Alternative Style's (icons, colors, spacing)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#alternative-style-settings)
 - [Custom Wallpapers](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#using-custom-wallpapers)
 - [Useful Settings (You may want!)](https://github.com/soulhotel/FF-ULTIMA/wiki/Settings#useful-settings-you-may-want-to-know-about)
-
+- Looking for [color scheme settings? ->](https://github.com/soulhotel/FF-ULTIMA/wiki/Color-Schemes)
+- Looking for [transparent theming? ->](https://github.com/soulhotel/FF-ULTIMA/wiki/Adaptive-Tab-Color-Configuration)
+- Looking for [adaptive tab color? ->](https://github.com/soulhotel/FF-ULTIMA/wiki/Adaptive-Tab-Color-Configuration)
 
 # Tab Settings
 
