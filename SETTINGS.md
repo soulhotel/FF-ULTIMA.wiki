@@ -340,12 +340,13 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 
 
 <details>
-<summary>ultima.navbar.bookmarks.fadout</summary>
+<summary>ultima.navbar.bookmarks.scrollable</summary>
 
 >
-- BOOKMARKS BAR WILL FADE OUT OF VIEW WHEN NOT INTERACTING
+- Makes the bookmarks toolbar scrollable
+- Through scrollbar dragging, shift + scroll, or mouses that support horizontal scrolling
 
-https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
+![Image](https://github.com/user-attachments/assets/8caa9c6d-af6c-4b11-bfdf-a732dda55642)
 
 </details>
 
@@ -354,9 +355,14 @@ https://github.com/user-attachments/assets/0b62a911-5eb2-482e-8910-9f57397d1336
 <summary>ultima.navbar.bookmarks.float</summary>
 
 >
-- Bookmarks bar becomes a detached floatable bar, it can be centered, float left, float right, become compact, tiny width (for just buttons).
+- Bookmarks bar becomes a detached floatable bar with `ultima.navbar.bookmarks.float`
+- It can be positioned and used in multiple layouts when used in combination with other "`ultima.navbar.bookmarks.`" settings
 
-wip
+![Image](https://github.com/user-attachments/assets/f50d37fb-a2ad-4522-aad2-fa22852ee9cb)
+
+![Image](https://github.com/user-attachments/assets/8caa9c6d-af6c-4b11-bfdf-a732dda55642)
+
+![Image](https://github.com/user-attachments/assets/a498711b-ac46-4fc4-a768-020674241f12)
 
 </details>
 
@@ -533,12 +539,22 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 
 <details>
-<summary>ultima.theme.color.swap</summary>
+<summary>user.theme.xtension.swap.addon.colors</summary>
 
 >
-- If an add-on theme isn't matching theme colors to well, this will help blend colors
+- If an add-on theme isn't matching theme colors to well, this will swap some of the color variables of the theme around
 
 [![Unsaved Image 22](https://github.com/user-attachments/assets/f83c03e0-fe51-4f13-a27d-ebea72ed0509)](https://youtu.be/jYbccJ1nXzk)
+</details>
+
+<details>
+<summary>ultima.spacing.compact.addonmanager</summary>
+
+>
+- Makes the addon manager & themes page a compact grid layout
+
+![compactaddon](https://github.com/user-attachments/assets/9f038884-f672-49ef-8108-db58809cdddc)
+
 </details>
 
 <!--
