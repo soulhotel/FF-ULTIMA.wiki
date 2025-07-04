@@ -6,10 +6,13 @@ FF Ultima supports Mica or Blurred Windows (All Operating Systems) through the u
 
 > Note: `user.theme.transparent` will not activate if you have other `user.themes` enabled.
 
+<img src="https://github.com/user-attachments/assets/f78d6606-e194-4b48-a395-145874789575" width=49%>
+<img src="https://github.com/user-attachments/assets/3be6c64b-338a-4c65-a183-3a0ac16896b5" width=49%>
+
 ### <ins>Setting up Mica for Windows
 
 1. Firefox about:config
-   - In `About:config` - `user.theme.transparent` & `browser.tabs.browser.tabs.allow_transparent_browser`.
+   - In `About:config` - `user.theme.transparent` & `browser.tabs.browser.tabs.allow_transparent_browser` - `✓ True`.
    - The theme's user.js already handles every other necessary setting.
 
 2. Mica4Everyone
