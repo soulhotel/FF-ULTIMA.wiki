@@ -37,8 +37,8 @@ FF Ultima supports Mica or Blurred Windows (All Operating Systems) through the u
 
 ## Gnome Setup
 
-1. Blur My Shell seems to be the only option for Gnome.
-   - In Settings, in Applications, enable `Dynamic Blur`,
+1. [Blur My Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) seems to be the only option for Gnome.
+   - In `Settings` - In `Applications` - Enable `Dynamic Blur`,
    - Keep `Focused window opacity` set to `full` for visibility.
    - Ensure Firefox is not blacklisted (is whitelisted).
    - You may have to restart Gnome Shell to see results: `Alt+F2`, type `r`.
