@@ -76,6 +76,16 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 
 
 
+<details>
+<summary>ultima.tabs.closetabbutton.on.icon</summary>
+
+>
+- Hovering over a tabs icon will present the "close tab" button.
+
+![Vid_20250728_233140](https://github.com/user-attachments/assets/3d529446-1460-40b3-9ba3-29ffa080a6ea)
+</details>
+
+
 
 <details>
 <summary>ultima.disable.alltabs.button</summary>
@@ -84,6 +94,28 @@ https://github.com/user-attachments/assets/96027739-de0c-4be1-bb47-ee3d367c2302
 - This hides the `all tabs` button that is always on the Navigation Bar.
 
 ![disablealltabs](https://github.com/user-attachments/assets/655cb288-16e1-4474-945a-8c182f668560)
+</details>
+
+
+
+<details>
+<summary>ultima.tabs.disable.update.dot</summary>
+
+>
+- HIDE THE UPDATE DOT THAT APPEARS ON UNSELECTED TABS
+
+![image](https://github.com/user-attachments/assets/a20a7749-1739-410b-bc9d-6ee27b1ccce7)
+
+</details>
+
+
+<details>
+<summary>ultima.tabs.always.show.pinned</summary>
+
+>
+- Restore unlimited size (height) to the pinned tab container. Reverting recent firefox change.
+...
+
 </details>
 
 
@@ -154,27 +186,6 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 
 
 <details>
-<summary>ultima.tabs.pinnedtabs.1</summary>
-
->
-- Restore unlimited size (height) to the pinned tab container. Reverting recent firefox change.
-...
-
-</details>
-
-
-
-<details>
-<summary>ultima.tabs.disable.update.dot</summary>
-
->
-- HIDE THE UPDATE DOT THAT APPEARS ON UNSELECTED TABS
-
-![image](https://github.com/user-attachments/assets/a20a7749-1739-410b-bc9d-6ee27b1ccce7)
-
-</details>
-
-<details>
 <summary>ultima.tabs.vertical.hide.the.bottom.button ➕ ultima.tabs.vertical.hide.the.bottom.buttons.off.hover</summary>
 
 >
@@ -187,6 +198,7 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 ![Vid_20250529_180401](https://github.com/user-attachments/assets/f78123cf-a299-40b7-b3bb-803a3c75b4a8)
 
 </details>
+
 
 
 
@@ -266,7 +278,7 @@ https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 <summary>user.theme.xtension.sidebery</summary>
 
 >
-- Sidebery will automatically be themed based on Color Scheme
+- Sidebery will automatically adapt to Color Scheme colors
 
 </details>
 
