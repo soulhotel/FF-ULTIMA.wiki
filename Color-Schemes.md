@@ -6,6 +6,7 @@
 - [Dusky](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/default) (Default Light)
 - [Catppuccin](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/catppuccin/readme.md)
 - [Catppuccin Mocha](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/catppuccin-mocha/readme.md) by [Draff](https://github.com/ItsLogic)
+- [Fluent](https://github.com/soulhotel/FF-ULTIMA/tree/firefox-upstream/theme/color-schemes/fluent/readme.md) by [Dreadbalaur](https://github.com/dreadbalaur)
 - [Gruvbox](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/gruvbox/readme.md)
 - [Kanagawa Wave](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/kanagawa-wave/readme.md) by [Pitchaya S](https://github.com/pitchaya-s)
 - [Midnight](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/midnight/readme.md)
