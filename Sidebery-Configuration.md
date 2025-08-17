@@ -12,6 +12,7 @@
 3. Enable `ultima.tabs.vertical.hide` to completely hide the Vertical tab bar.
    - `Optional` To keep the verttabbar accessible. Enable `ultima.tabs.vertical.hide.in.screenedge` to have them hide in screen edge.
    - `Optional` To keep the verttabbar accessible. Enable `ultima.tabs.vertical.hide.in.screencorner` to have them hide in bottom screen corner.
+   - `Optional` Turn off `ultima.sidebar.revamped.hide.when.horizontal` if the revamped sidebar is still visible.
 
 
 https://github.com/user-attachments/assets/20241a30-a7c5-4430-a6b5-ad65433005f9
