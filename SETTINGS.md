@@ -292,6 +292,15 @@ https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 </details>
 
 
+<details>
+<summary>ultima.sidebar.revamped.hide.when.horizontal</summary>
+
+> 
+- Hides the new revamped sidebar when using horizontal tabs
+...
+</details>
+
+
 
 <!--
 -----------------------------------------------------------------------------------------------------------------------
