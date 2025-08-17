@@ -3,7 +3,7 @@
 - [How to Update the theme Wiki ->](https://github.com/soulhotel/FF-ULTIMA/wiki/How-to-Update-the-Theme)
 
 # How to Update settings (manually)
-Sometimes, updating settings manually is much easier than reapply the user.js between updates. To add new settings manually:
+Sometimes, updating settings manually is much easier than reapplying the user.js between updates. To add new settings manually:
 1. Type `about:config` in your URL bar.
 2. Type the new setting(s) that you want to add to your theme.
 3. Then press the `+` button to enable them.
