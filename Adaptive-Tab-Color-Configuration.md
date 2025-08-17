@@ -1,6 +1,6 @@
 ## Adaptive Tab Color configuration
 
-> Returning Users: As of FF Ultima 3.0, Adaptive Tab Color compatibility relies solely on Default Firefox appearance. The logic is the same but is handled automatically. The setting `user.theme.adaptive` is no longer needed and can be removed. ATB doesn't offer much of a color palette besides the websites background-color as an accent, and some blends of blacks and whites, which end up looking extremely bland. This is about the best it will get.
+> ATB doesn't offer much of a color palette besides the websites background-color as an accent, and some iterations of blacks and whites, which end up looking extremely bland. This is about the best it will get.
 
 ## For best compatibility:
 
