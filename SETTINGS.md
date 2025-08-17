@@ -200,7 +200,35 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 </details>
 
 
+<details>
+<summary>ultima.tabs.multiline.labels</summary>
 
+>
+- Tabs can span multiple lines. This setting is quirky.. but also stable and a personal favorite. Only works with vertical tabs.
+
+![Vid_20250817_021240](https://github.com/user-attachments/assets/091a1865-4fb9-486e-8100-1422d948bb57)
+
+</details>
+
+<details>
+<summary>ultima.tabs.closetabbutton.on.icon</summary>
+
+>
+- The close tab button `x` sits on top of a tabs icon when hovered. Works on both horizontal and vertical tabs.
+
+![Vid_20250728_233140](https://github.com/user-attachments/assets/f3a19f47-a16a-4ee8-b909-7429d7f1a296)
+
+</details>
+
+<details>
+<summary>ultima.tabs.reverse.content.order</summary>
+
+>
+- This setting simply reverses the order in which things appear in a tab. Close button first, label second, icon last. Here's an example of it in action, with multiline tabs.
+
+<img width="49%" src="https://github.com/user-attachments/assets/366ba7f4-70fb-411c-8e6f-ece761241d72" />
+
+</details>
 
 
 <!--
