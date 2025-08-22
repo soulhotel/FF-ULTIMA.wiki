@@ -348,6 +348,16 @@ https://github.com/user-attachments/assets/ba481ce4-957a-4c06-a198-ce239be939f9
 https://github.com/user-attachments/assets/998fb2ef-3eca-4d0a-ab2e-76dec44cc15f
 </details>
 
+
+<details>
+<summary>ultima.navbar.float</summary>
+
+>
+- Like navbar autohide, this autohides the navigation bar, in a floating style
+
+<img width="100%" alt="fluent" src="https://github.com/user-attachments/assets/be397407-ecc0-43f5-bfbe-821777605f13" />
+</details>
+
 <details>
 <summary>ultima.navbar.hidebuttons</summary>
 
@@ -618,6 +628,17 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 
 
 <details>
+<summary>ultima.spacing.compact.menus</summary>
+
+>
+- for a more compact menu panel / extension panel
+
+<img height="400px" alt="Image" src="https://github.com/user-attachments/assets/0a2466b9-9588-470a-8f0c-4ddb05ccbf44" />
+<img height="400px" alt="Image" src="https://github.com/user-attachments/assets/6de48734-db2b-4bc6-a6af-33bd3cf1ed0e" />
+
+</details>
+
+<details>
 <summary>ultima.disable.contextmenu.icons</summary>
 
 >
@@ -626,9 +647,6 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 <img width="238" height="455" alt="image" src="https://github.com/user-attachments/assets/2d9d366d-cc7c-4609-9519-9da766be01b4" />
 
 </details>
-
-
-
 
 
 
