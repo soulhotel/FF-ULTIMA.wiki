@@ -487,7 +487,7 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 <summary>ultima.urlbar.centered</summary>
 
 >
-- CENTER URL BAR TEXT. To center the urlbar itself, just use `spacers` on the customize toolbar page.
+- This centers the text within the urlbar. To center the urlbar itself, just use `spacers` on the customize toolbar page.
 
 https://github.com/user-attachments/assets/c7c8efde-e693-40f7-bc8a-b6fea94f578b
 
@@ -509,10 +509,10 @@ https://github.com/user-attachments/assets/f0c7744a-f527-4025-b300-191922babacb
 
 
 <details>
-<summary>ultima.urlbar.hidebuttons</summary>
+<summary>ultima.urlbar.hide.buttons</summary>
 
 >
-- WHEN URL BAR IS NOT HOVERED, BUTTONS WILL HIDE
+- This hides the buttons within the urlbar, off hover
 
 https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
@@ -521,9 +521,9 @@ https://github.com/user-attachments/assets/f7233ffa-1deb-4ab5-b324-40575555ed3f
 
 
 <details>
-<summary>ultima.urlbar.suggestions</summary>
+<summary>ultima.urlbar.hide.searchsuggestions</summary>
 
-...
+This hides the "This time search with" url bar suggestions, when used with the new "bonnet" switcher, it hides that.
 
 </details>
 
