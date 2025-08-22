@@ -384,7 +384,12 @@ https://github.com/user-attachments/assets/ab5fc9d5-0114-4ba9-8d07-4fbc8b27b541
 
 
 <details>
-<summary>ultima.navbar.bookmarks.centered</summary>
+<summary>ultima.navbar.bookmarks.position</summary>
+
+- This setting controls the positioning of the bookmark toolbar items, from `left` to `center` to `right`.
+- Position "right", only really applies for a floating bookmarks toolbar.
+
+![Vid_20250822_014402](https://github.com/user-attachments/assets/6c4b40e1-bf76-4c28-84f3-f8d4260a6485)
 
 https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 
@@ -409,7 +414,8 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 
 >
 - Bookmarks bar becomes a detached floatable bar with `ultima.navbar.bookmarks.float`
-- It can be positioned and used in multiple layouts when used in combination with other "`ultima.navbar.bookmarks.`" settings
+- It can be positioned and used in multiple layouts when used in combination with the other "`navbar.bookmarks.`" settings
+- It is disabled when using `navbar.float`, since they achieve the same purpose.
 
 ![Image](https://github.com/user-attachments/assets/f50d37fb-a2ad-4522-aad2-fa22852ee9cb)
 
