@@ -639,12 +639,15 @@ https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
 </details>
 
 <details>
-<summary>ultima.disable.contextmenu.icons</summary>
+<summary>ultima.disable.contextmenu.icons ➕ ultima.disable.contextmenu.icons.all</summary>
 
 >
-- to disable the extension icons in context menus
+- to disable the icons in context menus
 
 <img width="238" height="455" alt="image" src="https://github.com/user-attachments/assets/2d9d366d-cc7c-4609-9519-9da766be01b4" />
+
+<img width="290" height="481" alt="Screenshot_20250824_171915" src="https://github.com/user-attachments/assets/44f52baf-ee68-4275-94b5-ac469c812401" />
+
 
 </details>
 
