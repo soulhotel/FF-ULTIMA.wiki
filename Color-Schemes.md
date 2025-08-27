@@ -12,4 +12,5 @@
 - [Midnight](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/midnight/readme.md)
 - [Transparent](https://github.com/soulhotel/FF-ULTIMA/tree/main/theme/color-schemes/transparent/readme.md) for Mica or Blur Support
 
-<img src="https://github.com/user-attachments/assets/3353a604-426c-45c4-adc9-640f644cedf0" width="700" />
+
+![fcss](https://github.com/user-attachments/assets/ea0be343-2563-4f4c-a8b9-63e7b2410d65)
