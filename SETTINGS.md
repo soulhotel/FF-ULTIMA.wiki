@@ -230,6 +230,16 @@ https://github.com/user-attachments/assets/9fa05514-6477-4dff-bd78-e050bf89f857
 
 </details>
 
+<details>
+<summary>user.theme.xtras.tab.outline.color</summary>
+
+>
+- You can specify a tab outline color by typing in a color (or gradient). Leave empty for no outline.
+
+![Vid_20250901_151025](https://github.com/user-attachments/assets/61fd57fb-1ab2-47fc-8115-d42e40056e07)
+
+</details>
+
 
 <!--
 -----------------------------------------------------------------------------------------------------------------------
