@@ -485,6 +485,86 @@ https://github.com/user-attachments/assets/00f8dee9-64dc-4c7f-8531-0c856c78d6db
 ![themeextensions](https://github.com/soulhotel/FF-ULTIMA/assets/155501797/b81bce27-5927-4a0d-9bd5-e970477458d9)
 </details>
 
+
+<!--
+-----------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------
+-----------------------------------------------------------------------------------------------------------------------
+-->
+
+# Content Area Settings
+
+<details>
+<summary>ultima.scrollbar.thin</summary>
+
+>
+- Forces a more *thin* scroll bar for content areas, very useful when combined with Windows 10. By @ mrodyhin 
+
+<img width="70%" alt="image" src="https://github.com/user-attachments/assets/08a516f8-6b92-43ae-9045-7e1e43979259" />
+</details>
+
+<details>
+<summary>ultima.spacing.compact</summary>
+
+>
+- Removes borders, rounding, shrinks tabs by a tiny percentage
+
+https://github.com/user-attachments/assets/22489b0c-3b99-48ed-897b-e2926e6672bd
+</details>
+
+<details>
+<summary>ultima.spacing.relaxed</summary>
+
+>
+- More "comfy" spacing between browser content, goes well with Side View extensions and Ultra-Wide displays
+
+![Screenshot_20250520_225549](https://github.com/user-attachments/assets/dd41b966-c48e-405d-8378-30d76fc19734)
+</details>
+
+<details>
+<summary>ultima.spacing.compact.contextmenu ➕ ultima.spacing.relaxed.contextmenu</summary>
+
+>
+- Spacing of context menu items
+- Mac OS needs to use firefoxes gtk context menu `widget.macos.native-context-menus`
+- Mac OS Users *should* use the gtk context menu, because it matches FF Ultimas theme.
+
+![context menu spacing](https://github.com/user-attachments/assets/87528b41-76a3-45e1-b492-915662df00d1)
+</details>
+
+
+
+<details>
+<summary>ultima.xstyle.newtab.rounded</summary>
+
+>
+- MAKE ELEMENTS ON THE NEW TAB PAGE MORE ROUND
+
+![new tab rounded elements](https://github.com/user-attachments/assets/ddc4da6f-6975-4f61-a8cd-cf734b7354d0)
+</details>
+
+
+
+<details>
+<summary>ultima.xstyle.private</summary>
+
+>
+- Private Window Home Page: Strong purple background removed, text removed. Less is more sometimes.
+
+![image](https://github.com/user-attachments/assets/aca4afd4-8bdb-47b5-98e9-7bcfddd68a23)
+</details>
+<details>
+<summary>ultima.spacing.compact.addonmanager</summary>
+
+>
+- Makes the addon manager & themes page a compact grid layout
+
+![compactaddon](https://github.com/user-attachments/assets/9f038884-f672-49ef-8108-db58809cdddc)
+
+</details>
+
+
+
 <!--
 -----------------------------------------------------------------------------------------------------------------------
 -----------------------------------------------------------------------------------------------------------------------
