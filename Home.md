@@ -1,3 +1,8 @@
+>[!NOTE]
+> This wiki is outdated as of 9/15/2025, please consider browsing the documentation at https://ff-ultima.github.io/ instead.
+>
+
+
 >[!TIP]
 > **Welcome to the Wiki**
 >
